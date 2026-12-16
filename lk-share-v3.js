@@ -8,7 +8,7 @@
     try { production = new URL(locationHref).origin === new URL(PRODUCTION).origin; } catch (_) {}
     const current=new URL(locationHref);
     if(!production&&current.hostname!=="127.0.0.1")throw Error("Share link unavailable on this host");
-    const u=new URL(production?PRODUCTION:"/variant-5.html",current);
+    const u=new URL(production?PRODUCTION:"/leasing-holding-demo-20261216/variant-5.html",current);
     u.searchParams.set("utm_source", "site_share");
     u.searchParams.set("utm_medium", "referral");
     u.searchParams.set("utm_campaign", "recommendation");

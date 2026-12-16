@@ -19,7 +19,7 @@ function root(href){
  try {
   const url = new URL(href);
   if (url.protocol === "http:" && url.hostname === "127.0.0.1" && url.port) {
-   return new URL("/variant-5.html", url).href;
+   return new URL("/leasing-holding-demo-20261216/variant-5.html", url).href;
   }
   if(url.origin===new URL(PROD).origin)return PROD;
   throw new RangeError("Share link unavailable on this host");

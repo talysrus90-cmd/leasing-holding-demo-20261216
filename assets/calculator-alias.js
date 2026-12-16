@@ -1,1 +1,1 @@
-(()=>{const u=new URL('/index.html',location.origin);u.search=location.search;u.hash=location.hash||'calc-section';location.replace(u.href)})();
+(()=>{const u=new URL('/leasing-holding-demo-20261216/index.html',location.origin);u.search=location.search;u.hash=location.hash||'calc-section';location.replace(u.href)})();

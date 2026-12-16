@@ -8,7 +8,7 @@ function calcLink(x,href){
  if(!api.valid(x)||!isRate(x.rate))throw new RangeError("Invalid parameters");
  const current=new URL(href);
  const trustedLocal=current.protocol==="http:"&&current.port&&(current.hostname==="127.0.0.1"||current.hostname==="desktop-p9lsggg.tail1a9660.ts.net");
- const u=trustedLocal?new URL("/index.html",current):new URL(api.root(href));
+ const u=trustedLocal?new URL("/leasing-holding-demo-20261216/index.html",current):new URL(api.root(href));
  u.searchParams.set("utm_source","calc_share");u.searchParams.set("utm_medium","referral");u.searchParams.set("utm_campaign","calculation");
  u.hash="calc=v3,"+[x.price,x.advance,x.term,x.type,x.rate].join(",");
  return u.href;
@@ -23,7 +23,7 @@ function decode(hash){
 function restore(doc,hash){
  const x=decode(hash);if(!x)return false;
  if(!hash.startsWith("#calc=v3,")){
-  const u=new URL("/legacy-calculator.html",location.origin);u.search=location.search;u.hash=hash;location.replace(u.href);return false;
+  const u=new URL("/leasing-holding-demo-20261216/legacy-calculator.html",location.origin);u.search=location.search;u.hash=hash;location.replace(u.href);return false;
  }
  const type=doc.getElementById("cType");
  if(!type||typeof syncPrice!=="function"||typeof syncAdvInput!=="function"||typeof setFinance!=="function")return false;

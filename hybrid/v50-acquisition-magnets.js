@@ -353,7 +353,7 @@
       ctaWrap.className = 'v50-result-actions';
       ctaWrap.setAttribute('data-v50-returned-cta', '1');
       ctaWrap.innerHTML = ''
-        + '<a class="v46-btn v46-btn--ghost" href="/marketplace.html?cond=returned">Открыть изъятую технику в каталоге</a>'
+        + '<a class="v46-btn v46-btn--ghost" href="/leasing-holding-demo-20261216/marketplace.html?cond=returned">Открыть изъятую технику в каталоге</a>'
         + '<button type="button" class="v46-btn" data-v50-prefill="returned">Запросить проверку изъятого лота</button>';
       returnedRoot.appendChild(ctaWrap);
     }

@@ -65,7 +65,7 @@ function hasInternalPrevious(){
    const e=n.entries().find(x=>x.index===i-1);
    const known=JSON.parse(sessionStorage.getItem("lh.navigation.known.v1")||"{}");
    const value=e?.url||known[e?.key];
-   if(value){const u=new URL(value,location.origin);return u.origin===location.origin&&!u.pathname.startsWith("/art/");}
+   if(value){const u=new URL(value,location.origin);return u.origin===location.origin&&!u.pathname.startsWith("/leasing-holding-demo-20261216/art/");}
   }
   if(!n&&document.referrer)return new URL(document.referrer).origin===location.origin&&history.length>1;
  }catch{}

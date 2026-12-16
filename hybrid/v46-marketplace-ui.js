@@ -14,7 +14,7 @@
     svg.setAttribute('aria-hidden', 'true');
     svg.setAttribute('focusable', 'false');
     const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-    use.setAttribute('href', '/art/v46-icons.svg#' + name);
+    use.setAttribute('href', '/leasing-holding-demo-20261216/art/v46-icons.svg#' + name);
     svg.appendChild(use);
     return svg;
   }
@@ -35,9 +35,9 @@
     return node;
   }
 
-  /* Inject compact switchable marketplace bridge on /catalog.html */
+  /* Inject compact switchable marketplace bridge on /leasing-holding-demo-20261216/catalog.html */
   function mountCatalogBridge() {
-    if (location.pathname !== '/catalog.html') return;
+    if (location.pathname !== '/leasing-holding-demo-20261216/catalog.html') return;
     const existing = byId('v46-catalog-mkt-bridge');
     const count = store.getShortlist().length;
     if (existing) {
@@ -57,7 +57,7 @@
         el('strong', {}, [iconUse('filter'), document.createTextNode(' Маркетплейс имущества')]),
         el('p', { textContent: `Избранное: ${count}` })
       ]),
-      el('a', { className: 'button button-primary', href: '/marketplace.html', textContent: 'Открыть маркетплейс →' })
+      el('a', { className: 'button button-primary', href: '/leasing-holding-demo-20261216/marketplace.html', textContent: 'Открыть маркетплейс →' })
     ]);
     finder.before(banner);
     flags?.apply(document);
@@ -272,7 +272,7 @@
         catSelect.append(el('option', { value: cat.id, textContent: cat.label }));
         rfqCat.append(el('option', { value: cat.id, textContent: cat.label }));
         taxStrip.append(el('button', { type: 'button', className: 'v46-tax-chip', 'data-cat': cat.id, 'data-primary': String(primary.includes(cat.id)), 'aria-pressed': 'false' }, [
-          photos[cat.id]?el('img',{src:'/art/v46-categories/'+photos[cat.id]+'-480.webp',alt:'',loading:'lazy',width:'480',height:'243'}):iconUse(cat.icon),
+          photos[cat.id]?el('img',{src:'/leasing-holding-demo-20261216/art/v46-categories/'+photos[cat.id]+'-480.webp',alt:'',loading:'lazy',width:'480',height:'243'}):iconUse(cat.icon),
           el('span', { textContent: labels[cat.id]||cat.label })
         ]));
       }
@@ -489,7 +489,7 @@
           const fav=el('button',{type:'button',className:'lh-model-save','aria-label':'В избранное: '+item.model,'aria-pressed':String(slSet.has(item.id))});
           fav.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg>';
           fav.addEventListener('click',()=>{store.toggleShortlist(item.id);fav.setAttribute('aria-pressed',String(store.getShortlist().includes(item.id)));updateCounts();if(shortlistOnly)renderGrid(false);});
-          const photo=el('img',{src:item.image||store.getCategoryMeta(item.category)?.image||'/art/v46-categories/equipment-480.webp',alt:'',className:'lh-model-image',loading:'lazy',width:480,height:240});
+          const photo=el('img',{src:item.image||store.getCategoryMeta(item.category)?.image||'/leasing-holding-demo-20261216/art/v46-categories/equipment-480.webp',alt:'',className:'lh-model-image',loading:'lazy',width:480,height:240});
           const apply=requestButton(item,'Лизинг','Подобрать');
           pick.removeAttribute('data-funding');pick.addEventListener('click',()=>{}, {once:true});
           gridEl.append(el('article',{className:'v46-lot-card lh-model-card','data-lot-id':item.id},[photo,el('div',{className:'lh-model-content'},[pick,el('div',{className:'lh-model-price',textContent:'Цена и наличие по запросу'}),el('div',{className:'lh-model-actions'},[apply,fav])]) ]));

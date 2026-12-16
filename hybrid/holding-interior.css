@@ -260,7 +260,7 @@ body.lh-interior {
 .lh-brand-mark {
   display: inline-block; flex: 0 0 48px; width: 48px; height: 28px;
   background: linear-gradient(125deg, #077b68 16%, #1ead8d 43%, #006485 61%, #153753 83%);
-  mask: url('/art/holding-v29/desktop-v40/brand-symbol-mask-v20.png') center / contain no-repeat;
+  mask: url('/leasing-holding-demo-20261216/art/holding-v29/desktop-v40/brand-symbol-mask-v20.png') center / contain no-repeat;
 }
 .lh-interior.lh-legal main {
   max-width: min(860px, 100%);

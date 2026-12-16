@@ -11,13 +11,13 @@ if(cat==="all"&&cond!=="returned"){
  document.body.classList.add("lh-condition-directory","lh-direct-category");
  const menu=document.querySelector('.lh-condition-categories[data-condition="'+entry+'"]');if(menu){menu.hidden=false;const search=document.querySelector(".lh-market-search");menu.before(search);}
 }else{
- back.href="/marketplace.html?cat=all&cond="+entry+"&mode="+(entry==="new"?"model":"stock")+"&view=category";
+ back.href="/leasing-holding-demo-20261216/marketplace.html?cat=all&cond="+entry+"&mode="+(entry==="new"?"model":"stock")+"&view=category";
 }
 const title=cat==="all"&&cond==="new"?"Новое имущество":cat==="all"&&cond==="used"?"Б/У имущество":names[cat]+(cond==="new"?" — новые":cond==="used"?" — с пробегом":cond==="returned"?" — возвратные":"");
 document.getElementById("lh-category-title").textContent=title;
 const allLink=document.getElementById("lh-all-category-link");
 allLink.hidden=cat==="all"&&cond!=="returned";
-allLink.href="/marketplace.html?cat=all&cond="+entry+"&mode="+(entry==="new"?"model":"stock")+"&view=category";
+allLink.href="/leasing-holding-demo-20261216/marketplace.html?cat=all&cond="+entry+"&mode="+(entry==="new"?"model":"stock")+"&view=category";
 document.title=title+" — Лизинг Холдинг";
 const note=document.getElementById("lh-market-reference-note");if(note)note.textContent="Наличие и цена уточняются";
 const empty=document.querySelector("#mkt-empty h2");if(empty)empty.textContent="Нет подтверждённых предложений";

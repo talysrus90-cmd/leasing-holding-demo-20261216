@@ -1,4 +1,4 @@
-(()=>{'use strict';const by=id=>document.getElementById(id);function readSelection(h){if(!h.startsWith('#request?')||h.length>2400)return null;const p=new URLSearchParams(h.slice(9)),m=(p.get('model')||'').trim().replace(/ +/g,' '),b=p.get('budget')||'';if([...p.keys()].some(k=>!['model','budget','asset_price','advance','term_months','annual_appreciation'].includes(k))||[...p.keys()].some(k=>p.getAll(k).length!==1))return null;if(!/^[\p{L}\p{N}][\p{L}\p{N} ._+\-/,():;\u2116%\u00d7]{0,119}$/u.test(m)||b&&!/^\d{1,9}$/.test(b)||b&&(+b<1||+b>150000000))return null;return {model:m,budget:b};}function openRequest(){const d=by('lc-request-panel');if(!d)return;d.open=true;}function restore(){const h=location.hash;if(h==='#request'||h.startsWith('#request?')){openRequest();const s=readSelection(h);if(location.pathname==='/legacy-calculator.html'&&s&&by('reqComment')&&!by('reqComment').value&&(!by('v655-asset')?.value||by('v655-asset').value.trim()===s.model)){by('reqComment').value='Предмет лизинга: '+s.model+(s.budget?'\nЖелаемый бюджет: '+new Intl.NumberFormat('ru-RU').format(+s.budget)+' ₽':'');}if(h.startsWith('#request?'))by('lc-request-panel')?.scrollIntoView({block:'start'});}}if(typeof document!=='undefined'){document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&a.getAttribute('href')==='#request')openRequest();});window.addEventListener('hashchange',restore);restore();}if(typeof module!=='undefined'&&module.exports)module.exports={readSelection};})();
+(()=>{'use strict';const by=id=>document.getElementById(id);function readSelection(h){if(!h.startsWith('#request?')||h.length>2400)return null;const p=new URLSearchParams(h.slice(9)),m=(p.get('model')||'').trim().replace(/ +/g,' '),b=p.get('budget')||'';if([...p.keys()].some(k=>!['model','budget','asset_price','advance','term_months','annual_appreciation'].includes(k))||[...p.keys()].some(k=>p.getAll(k).length!==1))return null;if(!/^[\p{L}\p{N}][\p{L}\p{N} ._+\-/,():;\u2116%\u00d7]{0,119}$/u.test(m)||b&&!/^\d{1,9}$/.test(b)||b&&(+b<1||+b>150000000))return null;return {model:m,budget:b};}function openRequest(){const d=by('lc-request-panel');if(!d)return;d.open=true;}function restore(){const h=location.hash;if(h==='#request'||h.startsWith('#request?')){openRequest();const s=readSelection(h);if(location.pathname==='/leasing-holding-demo-20261216/legacy-calculator.html'&&s&&by('reqComment')&&!by('reqComment').value&&(!by('v655-asset')?.value||by('v655-asset').value.trim()===s.model)){by('reqComment').value='Предмет лизинга: '+s.model+(s.budget?'\nЖелаемый бюджет: '+new Intl.NumberFormat('ru-RU').format(+s.budget)+' ₽':'');}if(h.startsWith('#request?'))by('lc-request-panel')?.scrollIntoView({block:'start'});}}if(typeof document!=='undefined'){document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&a.getAttribute('href')==='#request')openRequest();});window.addEventListener('hashchange',restore);restore();}if(typeof module!=='undefined'&&module.exports)module.exports={readSelection};})();
 (()=>{
 "use strict";
 if(typeof document==="undefined")return;
@@ -36,18 +36,18 @@ for(const type of ["touchstart","wheel","pointerdown","keydown"])addEventListene
 addEventListener("load",alignCalc,{once:true});addEventListener("hashchange",alignCalc);
 if(document.readyState==="complete")alignCalc();
 const quiz=document.getElementById("quizProtectedRequest");
-quiz?.addEventListener("click",()=>{const p=financeNumber(document.getElementById("qBudget")),a=financeNumber(document.getElementById("qAdv"));if(Number.isSafeInteger(p)&&Number.isSafeInteger(a)&&p>=500000&&p<=150000000&&a>=p*.05&&a<=p*.49)quiz.href="/apply/?"+new URLSearchParams({asset_price:String(p),advance:String(a)});});
+quiz?.addEventListener("click",()=>{const p=financeNumber(document.getElementById("qBudget")),a=financeNumber(document.getElementById("qAdv"));if(Number.isSafeInteger(p)&&Number.isSafeInteger(a)&&p>=500000&&p<=150000000&&a>=p*.05&&a<=p*.49)quiz.href="/leasing-holding-demo-20261216/apply/?"+new URLSearchParams({asset_price:String(p),advance:String(a)});});
 function showSelection(){
  const h=location.hash,out=document.getElementById("requestSelection"),link=document.getElementById("mainProtectedRequest");
  if(!out||!link)return;
- out.textContent="";out.hidden=true;link.href="/apply/";
+ out.textContent="";out.hidden=true;link.href="/leasing-holding-demo-20261216/apply/";
  if(!h.startsWith("#request?")||h.length>1609)return;
  const p=new URLSearchParams(h.slice(9)),model=(p.get("model")||"").trim().replace(/ +/g," "),budget=p.get("budget")||"";
  if([...p.keys()].some(k=>k!=="model"&&k!=="budget")||p.getAll("model").length!==1||p.getAll("budget").length>1)return;
  if(!/^[\p{L}\p{N}][\p{L}\p{N} ._+\-/,():;\u2116%\u00d7]{0,119}$/u.test(model))return;
  if(budget&&(!/^\d{1,9}$/.test(budget)||Number(budget)<1||Number(budget)>150000000))return;
  const query=new URLSearchParams({model});if(budget)query.set("budget",budget);
- link.href="/apply/#asset-selection?"+query;
+ link.href="/leasing-holding-demo-20261216/apply/#asset-selection?"+query;
  out.textContent="Выбранное имущество: "+model+(budget?". Бюджет до "+new Intl.NumberFormat("ru-RU").format(Number(budget))+" ₽.":".")+" Перенесём в заявку.";
  out.hidden=false;
  document.getElementById("request")?.scrollIntoView({block:"start"});

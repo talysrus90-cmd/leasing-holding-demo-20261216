@@ -4,7 +4,7 @@
 const ids=["cPriceNum","cAdvInput","cTerm","cRate","cType"];
 if(!ids.every(id=>document.getElementById(id)))return;
 const key="lh.calculator.inputs.v1";
-const mode=location.pathname==="/legacy-calculator.html"?"legacy":"annual";
+const mode=location.pathname==="/leasing-holding-demo-20261216/legacy-calculator.html"?"legacy":"annual";
 function entry(){return window.navigation?.currentEntry?.key||null}
 let ownEntry=entry();
 function read(){try{return JSON.parse(sessionStorage.getItem(key)||"{}")}catch{return {}}}

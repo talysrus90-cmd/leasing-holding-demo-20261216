@@ -25,8 +25,8 @@ document.addEventListener('click',e=>{
  if(d){if(typeof d.lhCloseScreen==='function')d.lhCloseScreen();else d.close();return;}
  save();
  const i=n?.currentEntry?.index;
- let fallback=safe(a.href||a.dataset.href||'')||new URL('/index.html',location.origin);
- if(fallback.href===location.href)fallback=new URL('/index.html',location.origin);
+ let fallback=safe(a.href||a.dataset.href||'')||new URL('/leasing-holding-demo-20261216/index.html',location.origin);
+ if(fallback.href===location.href)fallback=new URL('/leasing-holding-demo-20261216/index.html',location.origin);
  busy=true;
  const fail=()=>{busy=false;location.replace(fallback.href)};
  try{

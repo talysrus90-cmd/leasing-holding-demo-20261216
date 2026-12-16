@@ -508,7 +508,7 @@
       ? `Найдено моделей: ${shortlistTop.length}`
       : 'Ничего не найдено. Попробуйте другие параметры.';
 
-    const mktHref = '/marketplace.html' + (findCat.value !== 'all' ? `?cat=${encodeURIComponent(findCat.value)}` : '');
+    const mktHref = '/leasing-holding-demo-20261216/marketplace.html' + (findCat.value !== 'all' ? `?cat=${encodeURIComponent(findCat.value)}` : '');
     const assetSummary = [findQuery.value.trim() || findCat.options[findCat.selectedIndex]?.textContent, findSpecs.value.trim(), findDate.value ? `срок ${findDate.value}` : ''].filter(Boolean).join(', ');
     const intakeBtn = el('button', { type: 'button', id: 'de-find-to-intake', className: 'v46-btn v46-btn--primary', textContent: 'Подобрать с брокером' });
     intakeBtn.addEventListener('click', () => prefillIntake(assetSummary || 'Подбор имущества', false, false));
@@ -519,7 +519,7 @@
         cards.length ? el('div', { className: 'v47-option-list' }, cards) : null,
         el('div', { className: 'v46-tray-buttons' }, [
           intakeBtn,
-          el('a', { className: 'v46-btn', href: '/offer-compare.html', textContent: 'Сравнить продукты финансирования' }),
+          el('a', { className: 'v46-btn', href: '/leasing-holding-demo-20261216/offer-compare.html', textContent: 'Сравнить продукты финансирования' }),
           el('a', { className: 'v46-btn', 'data-lh-marketplace-feature': '', href: mktHref, textContent: 'Открыть каталог' })
         ])
       ])
@@ -609,7 +609,7 @@
           : el('p', { textContent: '' }),
         el('div', { className: 'v46-tray-buttons' }, [
           el('a', { className: 'v46-btn v46-btn--primary', href: `/index.html${calcHash}`, textContent: 'Открыть калькулятор' }),
-          el('a', { className: 'v46-btn', href: '/offer-compare.html', textContent: 'Сравнить 4 продукта финансирования' }),
+          el('a', { className: 'v46-btn', href: '/leasing-holding-demo-20261216/offer-compare.html', textContent: 'Сравнить 4 продукта финансирования' }),
           toIntakeBtn
         ])
       ])

@@ -242,7 +242,7 @@
       svg.setAttribute('class', 'v46-icon');
       svg.setAttribute('aria-hidden', 'true');
       const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-      use.setAttribute('href', '/art/v46-icons.svg#' + p.icon);
+      use.setAttribute('href', '/leasing-holding-demo-20261216/art/v46-icons.svg#' + p.icon);
       svg.appendChild(use);
       h3.append(svg, document.createTextNode(p.label));
 
