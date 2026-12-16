@@ -1,0 +1,158 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Лизинг Холдинг — ПК V37</title><style>html,body{margin:0;background:#e8f2f4}body{display:flex;justify-content:center}main{position:relative;width:min(100vw,1648px);aspect-ratio:1648/980;overflow:hidden}img,canvas{position:absolute;inset:0;width:100%;height:100%;display:block}canvas{pointer-events:none}.benefit-arrow{position:absolute;left:48.2%;top:8.6%;width:3.6%;height:6.4%;z-index:3;pointer-events:none;animation:benefitArrowBounce 1.02s ease-in-out infinite}@keyframes benefitArrowBounce{0%,100%{transform:translateY(-22%)}50%{transform:translateY(9%)}}@keyframes shine{from{background-position:120% 0}to{background-position:-80% 0}}@media(prefers-reduced-motion:reduce){.top-logo,.holding,.facade-logo,.benefit-arrow{animation:none}}.top-logo{position:absolute;left:10.009709%;top:1.085714%;width:6.849515%;height:6.182653%;z-index:2;pointer-events:none;mask:url(brand-symbol-mask-v20.png) center/100% 100% no-repeat;background:linear-gradient(112deg,transparent 36%,rgba(240,255,255,.62) 50%,transparent 64%);background-size:250% 100%;animation:shine 2.4s linear infinite;opacity:1;animation-delay:0s;mix-blend-mode:screen}.holding{position:absolute;left:28.442961%;top:1.932653%;width:13.245752%;height:5.759184%;z-index:2;pointer-events:none;mask:url(holding-mask-v29.png) center/100% 100% no-repeat;background:linear-gradient(112deg,transparent 36%,rgba(240,255,255,.62) 50%,transparent 64%);background-size:250% 100%;animation:shine 2.4s linear infinite;opacity:1;animation-delay:0s;mix-blend-mode:screen}.facade-logo{position:absolute;left:54.948790%;top:31.989796%;width:10.557419%;height:12.853954%;z-index:2;pointer-events:none;mask:url(facade-symbol-mask-v20.png) center/100% 100% no-repeat;background:linear-gradient(112deg,transparent 36%,rgba(240,255,255,.62) 50%,transparent 64%);background-size:250% 100%;animation:shine 2.4s linear infinite;opacity:0.66;animation-delay:-0.8s;mix-blend-mode:screen}</style><script defer src="/leasing-holding-demo-20261216/hybrid/interior-back-20261210.js"></script></head><body><main><img src="desktop-v37.png" alt="Лизинг Холдинг"><canvas></canvas><svg class="benefit-arrow" viewBox="0 0 64 88" aria-hidden="true">
+<defs><linearGradient id="benefitArrowRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#df2632"><animate attributeName="stop-color" values="#df2632;#d92b35;#df2632" dur="1.1s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#d92b35"><animate attributeName="stop-color" values="#d92b35;#df2632;#d92b35" dur="1.1s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#df2632"/></linearGradient></defs>
+<path d="M25 5 H39 V49 H57 Q60 49 58 52 L35 80 Q32 84 29 80 L6 52 Q4 49 7 49 H25 Z" fill="url(#benefitArrowRed)" stroke="#a91b27" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M28 9 V48" stroke="#ffaea2" stroke-width="1.4" stroke-linecap="round" opacity=".8"/>
+</svg><div class="top-logo"></div><div class="holding"></div><div class="facade-logo"></div></main><script>
+const W=1648,H=980,main=document.querySelector('main'),im=document.querySelector('img'),c=document.querySelector('canvas'),ctx=c.getContext('2d'),ns='http://www.w3.org/2000/svg';
+const defs=['M748 704 C748 732 128 789 128 834', 'M900 704 C900 732 1520 789 1520 834', 'M767 704 C767 732 302 788 302 833', 'M881 704 C881 732 1346 788 1346 833', 'M786 704 C786 732 476 788 476 833', 'M862 704 C862 732 1172 788 1172 833', 'M805 704 C805 732 650 783 650 828', 'M843 704 C843 732 998 783 998 828', 'M824 704 C824 732 823 767 823 812'];
+const rects=[[46, 832, 164, 111], [1438, 832, 164, 111], [220, 831, 164, 112], [1264, 831, 164, 112], [394, 831, 164, 112], [1090, 831, 164, 112], [568, 826, 164, 123], [916, 826, 164, 123], [743, 810, 161, 155]];
+const lengths=[];const paths=defs.map(d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);const l=p.getTotalLength();lengths.push(l);return Array.from({length:201},(_,i)=>{const a=p.getPointAtLength(l*i/200);return [a.x,a.y]})});
+const mobileLengths=['M422 886 C392 915 350 956 318 958', 'M518 886 C548 915 591 956 625 958', 'M434 886 C406 945 356 1111 318 1139', 'M506 886 C535 945 586 1111 625 1139', 'M446 886 C416 986 374 1314 318 1334', 'M494 886 C524 986 569 1314 625 1334', 'M458 886 C440 1120 366 1455 334 1514', 'M482 886 C501 1120 575 1455 608 1514', 'M470 886 L470 1493'].map(d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);return p.getTotalLength()});const speedScale=lengths.map((l,i)=>l/mobileLengths[i]);
+function point(p,v){const n=Math.max(0,Math.min(200,v*2)),i=Math.min(199,Math.floor(n)),f=n-i;return [p[i][0]+(p[i+1][0]-p[i][0])*f,p[i][1]+(p[i+1][1]-p[i][1])*f]}
+function line(c,p,a,z,w,color){a=Math.max(0,a);z=Math.min(100,z);if(z<=a)return;c.beginPath();c.moveTo(...point(p,a));for(let j=Math.floor(a*2)+1;j<z*2;j++)c.lineTo(...p[j]);c.lineTo(...point(p,z));c.lineCap='round';c.lineJoin='round';c.lineWidth=w;c.strokeStyle=color;c.stroke()}
+let base,frames=0;
+function resize(){const r=main.getBoundingClientRect(),d=Math.min(devicePixelRatio,1.5);c.width=Math.round(r.width*d);c.height=Math.round(r.height*d);ctx.setTransform(c.width/W,0,0,c.height/H,0,0);base=document.createElement('canvas');base.width=c.width;base.height=c.height;const b=base.getContext('2d');b.setTransform(c.width/W,0,0,c.height/H,0,0);paths.forEach(p=>{line(b,p,0,100,2.9,'#d72f39')})}
+new ResizeObserver(resize).observe(main);resize();
+function redPosition(u){const T=25/.725;if(u<0)return .45*u;if(u<T)return .45*u+.55*u*u/(2*T);return 25+u-T}
+function dashes(p,start,on,period,w,color){const phase=((start%period)+period)%period;for(let a=phase-period;a<115;a+=period)line(ctx,p,redPosition(a),redPosition(a+on),w,color)}
+// Only artwork moves; the card borders, background and lettering stay stationary.
+const artRects=[[74, 847, 121, 55], [1454, 840, 140, 62], [247, 833, 124, 69], [1293, 834, 114, 67], [421, 835, 119, 72], [1129, 835, 104, 73], [585, 834, 131, 71], [936, 835, 141, 70], [789, 819, 68, 48]];
+const patches=[];
+function prepareArtwork(){
+ if(!im.naturalWidth)return;
+ artRects.forEach(([x,y,w,h],i)=>{
+  const patch=document.createElement('canvas');patch.width=w;patch.height=h;
+  const pc=patch.getContext('2d');pc.drawImage(im,x,y,w,h,0,0,w,h);
+  pc.globalCompositeOperation='destination-in';
+  const m=document.createElement('canvas');m.width=w;m.height=h;const mc=m.getContext('2d');
+  mc.fillStyle='white';mc.fillRect(6,6,w-12,h-12);mc.filter='blur(3px)';mc.fillRect(6,6,w-12,h-12);
+  pc.drawImage(m,0,0);patches[i]=patch;
+ });
+}
+if(im.complete)prepareArtwork();else im.addEventListener('load',prepareArtwork,{once:true});
+function drawArtwork(i,e){
+ const patch=patches[i];if(!patch||e<.01)return;
+ const [x,y,w,h]=artRects[i],scale=1+.18*e;
+ const [rx,ry,rw,rh]=rects[i],lift=h*.045*e;
+ // Zoom only the artwork and lift it slightly, leaving text and borders stationary.
+ ctx.save();ctx.beginPath();ctx.rect(rx+4,ry+3,rw-8,Math.max(1,y+h-ry-3));ctx.clip();
+ ctx.drawImage(patch,x+w*(1-scale)/2,y+h*(1-scale)/2-lift,w*scale,h*scale);
+ ctx.restore();
+}
+
+// Central receiver: preserve the entire original card and replace only its small raster caption
+// with crisp text. The same impact energy drives every pixel of the central card.
+let centerCard=null;
+function prepareCenterCard(){
+ if(!im.naturalWidth)return;
+ const [x,y,w,h]=rects[8];
+ const patch=document.createElement('canvas');patch.width=w;patch.height=h;
+ const pc=patch.getContext('2d',{willReadFrequently:true});
+ pc.drawImage(im,x,y,w,h,0,0,w,h);
+ const top=102,bottom=144;
+ const original=pc.getImageData(0,0,w,h),clean=pc.createImageData(w,bottom-top);
+ for(let yy=top;yy<bottom;yy++){
+  const l=(yy*w+12)*4,r=(yy*w+w-13)*4;
+  for(let xx=0;xx<w;xx++){
+   const k=((yy-top)*w+xx)*4,f=Math.max(0,Math.min(1,(xx-12)/(w-25)));
+   for(let j=0;j<3;j++)clean.data[k+j]=original.data[l+j]*(1-f)+original.data[r+j]*f;
+   clean.data[k+3]=255;
+  }
+ }
+ // Replace text pixels inside the card only. Do not disturb its luminous border.
+ const band=document.createElement('canvas');band.width=w;band.height=bottom-top;
+ band.getContext('2d').putImageData(clean,0,0);
+ pc.drawImage(band,12,0,w-24,bottom-top,12,top,w-24,bottom-top);
+ const words=['\u043b\u0438\u0437\u0438\u043d\u0433\u043e\u0432\u044b\u0445','\u043a\u043e\u043c\u043f\u0430\u043d\u0438\u0439'];
+ let size=20;
+ pc.textAlign='center';pc.textBaseline='middle';
+ do{pc.font='700 '+size+'px Arial, sans-serif';if(Math.max(...words.map(v=>pc.measureText(v).width))<=w-22)break;size-=.5}while(size>10);
+ pc.fillStyle='#f7ffff';pc.shadowColor='rgba(0,25,30,.8)';pc.shadowBlur=1;
+ words.forEach((v,i)=>pc.fillText(v,w/2,115+i*19));
+ centerCard=patch;
+}
+function drawCenterCard(e){
+ if(!centerCard)return;
+ const [x,y,w,h]=rects[8],scale=1+0.1*e,xx=x+w*(1-scale)/2,yy=y+h*(1-scale)/2;
+ ctx.save();ctx.beginPath();ctx.roundRect(xx,yy,w*scale,h*scale,24*scale);ctx.clip();
+ ctx.drawImage(centerCard,xx,yy,w*scale,h*scale);ctx.restore();
+}
+function travelAt(distance,i){return distance/504*lengths[i]/1.40;}
+function impactEnergy(travel,len,i){
+ if(reduce||travel<len)return 0;
+ const age=(travel-len)/travelAt(504,i);
+ if(age>=.29)return 0;
+ // Contact occurs at age 0; a short rise followed by a smooth decay.
+ return age<.045?.30+.70*age/.045:Math.pow(1-(age-.045)/.245,2);
+}
+
+if(im.complete)prepareCenterCard();else im.addEventListener('load',prepareCenterCard,{once:true});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let start=0,metrics={phase:0,energy:0,frames:0};
+function frame(now){
+ if(!start)start=now;frames++;
+ const t=(now-start)/1000,phase=t%(1.55/.70),distance=phase*504;
+ ctx.clearRect(0,0,W,H);
+ const travels=lengths.map((_,i)=>travelAt(distance,i));
+ const energies=lengths.map((len,i)=>impactEnergy(travels[i],len,i));
+ const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
+ // Each path wakes at emission, then dims just after its own receiver is reached.
+ const rayStrengths=lengths.map((len,i)=>reduce?0:smooth(phase/.085)*(1-smooth((travels[i]-len)/travelAt(504,i)/.085)));
+ energies.forEach((e,i)=>{if(i!==8)drawArtwork(i,e);});
+ drawCenterCard(energies[8]);
+ if(base)ctx.drawImage(base,0,0,W,H);
+ paths.forEach((p,i)=>{
+  if(!reduce){
+   const power=rayStrengths[i];
+   if(power>.001){
+    const warm=ctx.createLinearGradient(...p[0],...p[200]);
+    for(let j=0;j<=24;j++){
+     const u=j/24,m=Math.pow(.5+.5*Math.cos((u*2.35-t/.58+i*.125)*Math.PI*2),3.2);
+     const r=Math.round(222+33*m),g=Math.round(25+40*m),b=Math.round(52-27*m);
+     warm.addColorStop(u,'rgb('+r+','+g+','+b+')');
+    }
+    ctx.save();ctx.globalAlpha=power*.36;
+    line(ctx,p,0,100,7.6,'#ff3442');
+    ctx.globalAlpha=power;
+    line(ctx,p,0,100,2.9+1.35*power,warm);
+    ctx.restore();
+   }
+   const len=lengths[i],travel=travels[i],head=travel/len*100,grow=1+.65*Math.max(0,Math.min(1,(head-50)/50)),tail=(travel-17*grow)/len*100,core=(travel-8*grow)/len*100;
+   if(travel<len+24*grow){
+    const u=100*grow/len,join=head-8*u;
+    ctx.save();ctx.shadowColor='#8aff15';ctx.shadowBlur=3*grow;
+    line(ctx,p,head-24*u,join,6.5*grow,'rgba(128,233,37,.62)');
+    ctx.shadowColor='#a0ff20';ctx.shadowBlur=4*grow;
+    line(ctx,p,join,head,5.2*grow,'#a8ff35');
+    ctx.shadowBlur=0;
+    line(ctx,p,head-6*u,head-2*u,2.4*grow,'#edffc4');
+    ctx.restore();
+   }
+  }
+  const [x,y]=p[200];
+  // Match the soft local receiver halos of the upper six cards; only the bottom three.
+  if(i>=6){
+   // Keep the receiver's soft illumination strictly inside its own rounded card.
+   const [rx,ry,rw,rh]=rects[i];
+   ctx.save();ctx.beginPath();ctx.roundRect(rx,ry,rw,rh,33);ctx.clip();
+   const halo=ctx.createRadialGradient(x,y,2,x,y,23);
+   halo.addColorStop(0,'rgba(255,244,237,.96)');
+   halo.addColorStop(.35,'rgba(255,220,215,.88)');
+   halo.addColorStop(.68,'rgba(255,205,202,.55)');
+   halo.addColorStop(1,'rgba(255,205,202,0)');
+   ctx.fillStyle=halo;ctx.beginPath();ctx.arc(x,y,23,0,Math.PI*2);ctx.fill();ctx.restore();
+  }
+  ctx.beginPath();ctx.arc(x,y,11,0,Math.PI*2);ctx.fillStyle='rgba(247,65,58,.15)';ctx.fill();
+  ctx.beginPath();ctx.arc(x,y,5.8,0,Math.PI*2);ctx.fillStyle=i===8?'#ffd0bf':'#ffb2a1';ctx.fill();ctx.strokeStyle=i===8?'#ff665c':'#ff7768';ctx.lineWidth=1.2;ctx.stroke();
+  const e=energies[i];
+  if(e>0){
+   ctx.save();ctx.globalAlpha=e;
+   const glow=ctx.createRadialGradient(x,y,1,x,y,17);
+   glow.addColorStop(0,'#edffc4');glow.addColorStop(.4,'#a8ff35');glow.addColorStop(1,'rgba(168,255,53,0)');
+   ctx.fillStyle=glow;ctx.beginPath();ctx.arc(x,y,17,0,Math.PI*2);ctx.fill();
+   ctx.restore();
+  }
+ });
+ metrics={phase,energies,frames,travels,rayStrengths,lengths:[...lengths],centerScale:1+0.1*energies[8],centerReady:!!centerCard};if(!reduce)requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);window.approvedLive={get frames(){return frames},get metrics(){return metrics},paths:9,ends:paths.map(p=>p[200])};
+</script></body></html>
