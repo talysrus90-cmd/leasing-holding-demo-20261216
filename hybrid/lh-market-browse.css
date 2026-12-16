@@ -1,0 +1,45 @@
+
+.lh-interior .v46-mkt-main{padding-top:12px!important}
+.lh-market-heading{margin:0 0 12px}
+.lh-market-heading h1{font-size:clamp(25px,4vw,36px);line-height:1.15;margin:0;color:#142b45}
+.lh-market-heading p{margin:4px 0;color:#087354;font-weight:650;font-size:14px}
+.lh-market-search{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:6px;margin:6px 0 14px}
+.lh-market-search label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lh-market-search input{width:100%;height:44px;background:white;border:2px solid #08785d;border-radius:10px;padding:0 12px;font-size:16px;box-sizing:border-box}
+.lh-market-search button{min-height:44px}
+.lh-market-section-title{font-size:19px;margin:8px 0;color:#142b45}
+.v46-mkt-main .v46-tax-strip{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;overflow:visible!important;margin:0!important;padding:0!important}
+.v46-mkt-main .v46-tax-chip{display:flex!important;flex-direction:column;justify-content:center;align-items:center;white-space:normal!important;text-align:center;min-height:78px;padding:8px!important;gap:5px!important;font-size:12px;line-height:1.2;color:#142b45;background:white;border:1px solid #c6d6df}
+.v46-mkt-main .v46-tax-chip img{display:block;width:100%;aspect-ratio:2/1;height:auto;object-fit:cover;border-radius:6px}
+.v46-mkt-main .v46-tax-chip .v46-icon{width:25px;height:25px}
+.v46-mkt-main .v46-tax-chip[aria-pressed=true]{border:2px solid #08785d!important;background:#e7f5ef!important;color:#085944!important}
+.lh-market-reference-note{font-size:13px;color:#40566c;margin:12px 0 6px}
+.lh-market-filters{margin:8px 0;background:#fff;border:1px solid #b9ccd7;border-radius:10px;padding:8px 12px}
+.lh-market-filters summary{font-weight:700;cursor:pointer;padding:7px 0}
+.lh-market-filters .v46-filter-bar{margin:8px 0 0!important;box-shadow:none!important;border:none!important;padding:0!important}
+.lh-market-model-link{border:0;background:transparent;padding:0;text-align:left;color:#142b45;font:inherit;cursor:pointer}
+.lh-market-model-link:hover{text-decoration:underline}
+.v46-mkt-main .v46-lot-card{overflow:hidden}
+.v46-mkt-main .v46-lot-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.v46-mkt-main .v46-lot-actions .v46-btn{padding:7px 5px!important;font-size:12px!important;white-space:normal}
+.v46-mkt-main .lh-rc10-tools{display:none!important}
+@media(max-width:650px){
+ .v46-mkt-main .v46-tax-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .v46-mkt-main .v46-tax-chip{min-height:70px;font-size:11px!important}
+ .v46-mkt-main .v46-lot-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
+ .v46-mkt-main .v46-lot-body{padding:9px!important;min-width:0}
+ .v46-mkt-main .v46-lot-title{font-size:15px!important;overflow-wrap:anywhere}
+ .v46-mkt-main .v46-lot-variant,.v46-mkt-main .v46-lot-attrs{font-size:11px!important;overflow-wrap:anywhere}
+ .v46-mkt-main .v46-toolbar{gap:6px!important}
+}
+
+.lh-market-category-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.lh-market-category-heading .v46-btn{min-height:36px;font-size:12px;padding:5px 10px}
+.v46-tax-strip[data-expanded=false] .v46-tax-chip:not([data-primary=true]){display:none!important}
+.v46-tax-strip .v46-tax-chip[data-cat=cars]{order:-6}
+.v46-tax-strip .v46-tax-chip[data-cat=trucks]{order:-5}
+.v46-tax-strip .v46-tax-chip[data-cat=machines]{order:-4}
+.v46-tax-strip .v46-tax-chip[data-cat=equipment]{order:-3}
+.v46-tax-strip .v46-tax-chip[data-cat=farm]{order:-2}
+.v46-tax-strip .v46-tax-chip[data-cat=warehouse]{order:-1}
+@media(min-width:651px){.v46-mkt-main .v46-tax-strip{grid-template-columns:repeat(6,minmax(0,1fr))}}

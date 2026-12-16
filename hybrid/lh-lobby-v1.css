@@ -1,0 +1,11 @@
+/* Local Compass Studio extension; does not affect other pages. */
+#lh-content #lobby-search{display:block;width:100%;min-height:44px;padding:12px 14px;margin:6px 0 12px;border:1px solid #9aafba;border-radius:12px;background:#fff;color:#152f43;font:inherit}
+#lh-content .lobby-group{margin:12px 0;border:1px solid #d5e2e8;border-radius:12px;padding:12px}
+#lh-content .lobby-group summary{cursor:pointer;min-height:44px;padding:10px;font-weight:650}
+#lh-content .lobby-count{font-variant-numeric:tabular-nums;font-weight:normal}
+#lh-content .lobby-planned{border:1px dashed #9aafba;border-radius:12px;padding:16px;list-style:none}
+#lh-content .lobby-planned span{display:block;margin-top:8px}
+#lh-content :is(a,input,summary):focus-visible{outline:3px solid #08786d;outline-offset:3px}
+#lh-content [hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#lh-content *{animation:none!important;transition:none!important}}
+#lh-content .lobby-search-miss{display:none!important}

@@ -1,0 +1,19 @@
+/* V655 compact client workflow; existing calculator mathematics retained. */
+#calc-section #calcFindLink{display:flex!important;width:100%!important;box-sizing:border-box;min-height:48px;align-items:center;justify-content:center;margin:0 0 12px!important;background:#087f5b!important;color:#fff!important;border-radius:12px;position:relative;overflow:hidden;text-decoration:none}
+#calc-section .section-title{margin:0 0 10px!important}
+#calcTab .calc-type-combo #cTypeText{padding-right:10px!important;width:100%!important;max-width:none!important}
+#calcTab .calc-type-combo{width:100%!important}
+#calcTab #calcQuickShare{visibility:visible!important;opacity:1!important;display:inline-flex!important;min-height:44px!important;white-space:normal!important;color:#08734f!important}
+#calcTab #calcQuickShare svg{animation:v655-pulse 2.4s ease-in-out infinite;width:18px!important;height:18px!important}
+@keyframes v655-pulse{50%{transform:scale(1.16)}}
+.v655-shine{position:relative;overflow:hidden;background:#087f5b!important;color:white!important;border-radius:12px!important;cursor:pointer;font-weight:700;min-height:48px;display:flex!important;align-items:center;justify-content:center}
+.v655-shine::after,#calcFindLink::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 32%,#ffffff45 48%,transparent 64%);transform:translateX(-100%);animation:v655-shine 4s infinite}
+@keyframes v655-shine{0%,55%{transform:translateX(-100%)}90%,100%{transform:translateX(100%)}}
+.v655-form{display:grid;gap:10px}.v655-form label:not(.v655-consent){display:grid;gap:4px;font-weight:600}.v655-form input:not([type=checkbox]),.v655-form textarea,.v655-dialog textarea{width:100%;min-width:0;box-sizing:border-box;border:1px solid #ccd9df;border-radius:8px;padding:10px;font:inherit;background:white}
+.v655-consent{display:flex!important;gap:9px;align-items:flex-start;font-size:13px;font-weight:400;line-height:1.45;margin:8px 0}.v655-consent input{width:20px!important;height:20px!important;flex:0 0 20px;accent-color:#087f5b}.v655-consent a{text-decoration:underline;color:#08734f}
+.v655-dialog{width:min(440px,calc(100% - 32px));max-height:85dvh;overflow:auto;box-sizing:border-box;border:1px solid #d5e4e1;border-radius:16px;padding:18px;background:white;color:#162a3e}.v655-dialog::backdrop{background:#10253e66}.v655-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.v655-head h3{margin:0;font-size:18px}.v655-head button{min-width:44px;min-height:44px;border:0;border-radius:8px;font-size:24px;cursor:pointer}.v655-channels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.v655-channels button{white-space:normal;min-width:0;min-height:48px;padding:8px;justify-content:center;text-align:center}#v655-send-status{font-size:13px;line-height:1.4;margin:8px 0}#v655-fallback[hidden]{display:none!important}.v655-form button[type=submit],#v655-offer-form button[type=submit]{width:100%;min-height:46px}
+@media(prefers-reduced-motion:reduce){.v655-shine::after,#calcFindLink::after,#calcQuickShare svg{animation:none!important}}
+
+#calcTab .calc-type-combo #cType[hidden]{display:none!important}
+
+.v656-policy{margin:0 0 8px;font-size:13px;line-height:1.4}.v656-policy a{color:#08734f;text-decoration:underline}

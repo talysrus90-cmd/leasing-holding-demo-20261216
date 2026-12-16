@@ -1,0 +1,35 @@
+/* Customer presentation only. Original homepage and calculator excluded. */
+body.lh-interior{background:#edf2f7;color:#152d45}
+.lh-interior :is(.v46-mkt-hero,.v46-panel,.v47-p1-list>details,.v46-lot-card,.v46-filter-bar){background:#fff!important;border:1px solid #c7d5e0!important;border-radius:16px!important;box-shadow:0 4px 14px #152d4508}
+.lh-interior .v46-mkt-hero{background:linear-gradient(125deg,#183c59,#105d68)!important;color:#fff!important;padding:24px!important}
+.lh-interior .v46-mkt-hero h1{font-size:clamp(28px,5vw,43px)!important;line-height:1.13!important;color:#fff!important;letter-spacing:-.025em}
+.lh-interior .v46-mkt-hero p{color:#e6f4f4!important;font-size:15px!important;line-height:1.5!important;margin:8px 0 0!important}
+.lh-interior .v46-filter-bar{background:#dce7f1!important;padding:14px!important;gap:12px!important}
+.lh-interior .v46-field label{font-size:13px!important;font-weight:700!important;color:#234661!important;margin-bottom:4px}
+.lh-interior .v46-field :is(input,select,textarea){background:#fff!important;color:#152d45!important;border:1px solid #8da7bd!important;border-radius:10px!important;min-height:44px!important;font-size:16px!important}
+.lh-interior .v46-field :is(input,textarea)::placeholder{color:#60778c!important;opacity:1}
+.lh-interior :is(.v46-btn,.v46-tax-chip){background:#e5edf5!important;border:1px solid #a7bdd0!important;color:#183d5b!important;border-radius:10px!important;min-height:44px!important;font-size:14px!important;font-weight:650!important}
+.lh-interior :is(.v46-btn--primary,.v46-tax-chip[aria-pressed=true],.v46-btn[aria-pressed=true]){background:#08785d!important;color:#fff!important;border-color:#08785d!important}
+.lh-interior #mkt-reset{background:#fff2df!important;border-color:#d6a861!important;color:#784400!important}
+.lh-interior .v46-lot-grid{gap:12px!important}
+.lh-interior .v46-lot-body{padding:16px!important;gap:8px!important}
+.lh-interior .v46-lot-title{font-size:19px!important;line-height:1.3!important;margin:0!important;color:#152d45!important}
+.lh-interior .v46-lot-variant{font-size:14px!important;line-height:1.45!important;color:#475f73!important}
+.lh-interior .v46-lot-price{font-size:20px!important;font-weight:800!important;color:#08765b!important}
+.lh-interior .v46-lot-attrs{font-size:13px!important;color:#40586b!important}
+.lh-interior .v46-lot-actions{gap:7px!important}
+.lh-interior .v46-dialog{max-height:calc(100dvh - 24px)!important;max-width:min(720px,calc(100vw - 20px))!important;overflow:auto!important;padding:0!important;background:white!important}
+.lh-interior .v46-dialog-head{position:sticky!important;top:0;z-index:2;background:#e5edf5!important;padding:10px 16px!important}
+.lh-interior #mkt-detail-body{padding:16px!important}
+.lh-interior .v47-tab{background:#e4edf5!important;color:#183d5b!important;border:1px solid #a7bdd0!important;border-radius:12px!important}
+.lh-interior .v47-tab[aria-selected=true]{background:#08785d!important;color:white!important;border-color:#08785d!important}
+.lh-interior .v47-tab[aria-selected=true] .v47-tab-sub{color:#e8fff5!important}
+.lh-interior .v47-p1-list>details{border-left:4px solid #537da2!important}
+.lh-interior .v47-p1-list>details summary{font-size:15px!important;font-weight:700!important;min-height:50px!important}
+.lh-interior .v47-consent-group .lh-confirm{font-size:14px!important;line-height:1.45!important}
+.lh-interior :is(button,a,input,select,textarea):focus-visible{outline:3px solid #235fac!important;outline-offset:3px!important}
+.lh-interior [hidden]{display:none!important}
+.lh-interior .lh-rc10-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.lh-interior .lh-rc10-tools a{display:inline-flex;align-items:center;gap:6px;padding:10px 13px;border-radius:10px;background:#dce8f4;color:#153b5c;text-decoration:none;font-weight:700;min-height:44px}
+.lh-interior .lh-rc10-tools a:first-child{background:#08785d;color:white}
+@media(max-width:600px){.lh-interior .v46-mkt-hero{padding:19px!important}.lh-interior .v46-field label{font-size:13px!important}.lh-interior .v46-lot-grid{grid-template-columns:1fr!important}.lh-interior .v46-lot-body{padding:14px!important}.lh-interior .v46-lot-actions{grid-template-columns:1fr 1fr!important}.lh-interior .v46-btn{padding:9px 10px!important}.lh-interior .v46-lot-card{min-height:0!important}}

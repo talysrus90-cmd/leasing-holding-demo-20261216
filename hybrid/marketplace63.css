@@ -1,0 +1,33 @@
+/* CP63: restore the light CP61 layout. Only comparison, typography and scroll behavior change. */
+#why-broker{background:linear-gradient(180deg,#edf5fc,#fff 85%)!important}
+#why-broker .lm63-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:14px;min-height:145px;margin:0 0 10px;padding:17px 14px;background:#e8f1fa}
+#why-broker .lm63-hero:before{content:"";position:absolute;inset:0 0 0 32%;z-index:-2;background:url('../art/cp62/hero.webp') center right/cover no-repeat;opacity:.72}
+#why-broker .lm63-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#f3f8fc 0%,#edf5fc 43%,#edf5fce6 54%,#edf5fc70 77%,#edf5fc30 100%)}
+#why-broker .lm63-hero h1{font-size:clamp(23px,5.9vw,38px)!important;line-height:1.13!important;max-width:720px;color:var(--lm-color-hero-ink)!important;margin:0 0 10px!important;font-weight:800!important}
+#why-broker .lm63-hero .accent-word{color:var(--lm-color-brand)!important}
+#why-broker .lm63-hero p{margin:0;max-width:60%;font-size:14px;font-weight:600;line-height:1.25;color:#30465d;border-left:3px solid #12956b;padding-left:9px}
+#why-broker .comparison-crops{gap:9px!important}
+#why-broker .comparison-full .lk-comparison-readable{grid-template-columns:33% minmax(0,1fr)!important;grid-template-rows:auto auto auto!important;gap:3px 10px!important;padding:8px!important;align-content:center!important;min-height:0!important;border-radius:13px!important}
+#why-broker .comparison-full .lk-direct{background:#fff!important}
+#why-broker .comparison-full .lk-compass{background:linear-gradient(125deg,#f4fbf7,#e6f5ec)!important}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top img{position:static!important;grid-column:1!important;grid-row:1/4!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;align-self:stretch!important;inset:auto!important;margin:0!important;border-radius:9px!important;box-shadow:none!important}
+#why-broker .comparison-full .lk-direct .lk-comparison-top img{filter:saturate(.38) brightness(1.09) contrast(.94)}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top strong{font-weight:750!important;line-height:1.15!important}
+#why-broker .comparison-full .lk-comparison-readable li{line-height:1.18!important}
+#why-broker .lk-direct li:before,#why-broker .lk-compass li:before{display:inline-grid!important;place-items:center;min-width:15px;width:15px;height:15px;border-radius:50%;font-size:11px!important;line-height:1!important;color:#fff!important;margin-top:1px}
+#why-broker .lk-direct li:before{background:var(--lm-color-danger)}
+#why-broker .lk-compass li:before{background:var(--lm-color-success)}
+
+/* Keep the original header; hide only on downward scroll. */
+body>header{transition:transform .22s ease!important}
+body.lm63-down>header{transform:translateY(-110%)!important;pointer-events:none}
+#lm63-scroll-apply{position:fixed;right:12px;top:10px;z-index:899;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;background:#087f5b;color:white;font-size:14px;font-weight:750;box-shadow:0 4px 12px #142b4529;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .2s,transform .2s,visibility .2s}
+body.lm63-down #lm63-scroll-apply{opacity:1;visibility:visible;transform:none}
+body.lm63-down [data-lk-share]:not(header *){visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+@media(prefers-reduced-motion:reduce){body>header,#lm63-scroll-apply{transition:none!important}}
+
+/* Calculator focus: keep document geometry, suppress only global floating controls. */
+@media(max-width:767px){
+body.lm63-calc-focus>header{transform:translateY(-110%)!important;visibility:hidden!important;pointer-events:none!important;transition:none!important}
+body.lm63-calc-focus #lm63-scroll-apply,body.lm63-calc-focus #lkShareFloat{visibility:hidden!important;opacity:0!important;pointer-events:none!important;transition:none!important}
+}

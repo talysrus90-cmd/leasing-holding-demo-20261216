@@ -1,0 +1,118 @@
+/* RC11 design roles. Scoped to existing surfaces; hero iframe and calculations untouched. */
+:root{--lh11-bg:#e5edf4;--lh11-card:#fff;--lh11-nav:#cfdfee;--lh11-dark:#102d46;--lh11-primary:#08785d;--lh11-secondary:#175dc1;--lh11-warning:#fff1d8;--lh11-text:#152d45;--lh11-muted:#42596e}
+.lh11-icon{display:inline-block;width:22px;height:22px;flex:none;vertical-align:middle;fill:none;stroke:currentColor}
+body:not(.lh11-page) :is(#services,#b2b,#send-offer){background:var(--lh11-bg)!important}
+body:not(.lh11-page) #calc-section{background:#dce9ef!important}
+#services .lh11-service-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;margin:0 0 20px!important}
+#services .lh11-service{display:grid!important;grid-template-columns:44px minmax(0,1fr) 18px;align-items:center!important;gap:12px!important;background:white!important;border:1px solid #bdcddd!important;border-radius:14px!important;padding:14px!important;text-decoration:none!important;min-height:84px!important;box-shadow:0 3px 12px #163c5809!important;color:var(--lh11-text)!important}
+.lh11-symbol{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;flex:none;background:#dce9fc;color:#175dc1}
+.lh11-violet .lh11-symbol,.lh11-partner-3 .lh11-symbol{background:#ede5fa;color:#7045b8}
+.lh11-green .lh11-symbol,.lh11-partner-1 .lh11-symbol{background:#e0f3ea;color:#08785d}
+.lh11-amber .lh11-symbol,.lh11-partner-2 .lh11-symbol{background:#fff1d8;color:#8a5000}
+.lh11-cyan .lh11-symbol,.lh11-partner-4 .lh11-symbol{background:#dceff6;color:#166a85}
+#services .lh11-label{display:block!important;min-width:0}
+#services .lh11-label strong{display:block!important;font-size:15px!important;line-height:1.28!important;color:var(--lh11-text)!important;margin:0 0 3px!important;font-weight:750!important}
+#services .lh11-label small{display:block;font-size:12px!important;line-height:1.35;color:var(--lh11-muted)!important}
+#services .lh11-service>.lh11-icon{width:17px;height:17px;color:#52718b}
+#services .v46-home-bridge{background:linear-gradient(125deg,#102d46,#135363)!important;border:1px solid #34586e!important;border-radius:18px!important;box-shadow:0 6px 20px #102d461c!important;padding:18px!important}
+#services .v46-home-bridge-copy strong{color:white!important;font-size:21px!important;line-height:1.25!important}
+#services .v46-home-bridge-copy span{color:#d8e9f4!important;font-size:14px!important}
+#services .v46-bridge-btn--primary{background:#08785d!important;color:white!important}
+#services .v46-bridge-btn--ghost{background:#27485e!important;border:1px solid #7895a9!important;color:white!important}
+#calc-section #calcFullResult{background:linear-gradient(140deg,#102d46,#183e58)!important;border:1px solid #355a72!important;box-shadow:0 8px 22px #102d4626!important;color:#fff!important}
+#calc-section #calcFullResult :is(dt,dd,small){color:#e1edf6!important}
+#calc-section #calcFullResult :is(#resMonthly,#uTaxOsno){color:#72e8be!important}
+#calc-section #calcFullResult :is(#resTerm,#resRate,.calc-annual-unit){color:#ffe49b!important}
+#calc-section #calcFullResult .unified-breakdown :is(dt,dd){border-color:#49677c!important}
+#calc-section .calc-tax-method{margin-top:12px!important;background:#fff1d8!important;border:1px solid #d6ab62!important;border-radius:11px!important;color:#684300!important;padding:10px 12px!important}
+#calc-section .calc-tax-method summary{font-size:13px!important;font-weight:750!important;color:#684300!important;cursor:pointer!important;min-height:28px!important}
+#calc-section .calc-tax-method p{color:#634a2e!important;font-size:13px!important;line-height:1.5!important}
+#calc-section #calcLive{background:#102d46!important;border:1px solid #3e6179!important}
+#b2b .partner-v627-grid{gap:12px!important}
+#b2b .partner-v627-card .lh11-partner{display:grid!important;grid-template-columns:44px minmax(0,1fr) 20px;align-items:center!important;gap:12px!important;padding:13px!important;border:1px solid #b8cadb!important;background:white!important;border-radius:14px!important;min-height:72px!important;box-shadow:0 3px 12px #163c580a!important}
+#b2b .lh11-partner strong{font-size:16px!important;line-height:1.25!important;color:#153a58!important;min-width:0}
+#b2b .lh11-partner>span:last-child{color:#08785d!important;font-weight:750}
+.lh11-delivery-link{margin:12px 0;display:grid;grid-template-columns:44px 1fr 22px;align-items:center;gap:12px;padding:14px;background:#dceff6;border:1px solid #8eafc3;border-radius:14px;color:#153a58;text-decoration:none;font-weight:700}
+.lh11-delivery-link>.lh11-icon:first-child{width:32px;height:32px;color:#166a85}
+.lh11-delivery-link small{display:block;color:#42596e;font-weight:500;font-size:13px}
+.site-footer :is(.footer-phone,.footer-email){font-size:16px!important;line-height:1.45!important;font-weight:650!important;overflow-wrap:anywhere!important}
+.site-footer .footer-email{font-size:14px!important}
+.site-footer .footer-contacts{min-width:0!important}
+.lh11-market{background:linear-gradient(120deg,#102d46,#174559)!important;color:white!important;padding:24px 0!important;overflow:hidden}
+.lh11-market-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.lh11-market-title :is(h2,.section-title){color:white!important;font-size:clamp(22px,3vw,30px)!important;margin:0!important;line-height:1.2}
+.lh11-pause{font:inherit;font-size:12px;font-weight:650;padding:9px 12px;min-height:40px;color:white;background:#2c4e65;border:1px solid #92adbf;border-radius:9px;cursor:pointer;flex:none}
+.lh11-lane{overflow:hidden;margin:8px 0}
+.lh11-track{width:max-content;display:flex}
+.lh11-run{display:flex;gap:8px;padding-right:8px;min-width:min(100vw,1280px);justify-content:space-around;flex:none}
+.lh11-company{display:flex;align-items:center;gap:9px;white-space:nowrap;min-height:49px;font-size:13px;font-weight:700;background:white;color:#19384e;border-radius:10px;border:1px solid #c7d8e5;padding:8px 12px}
+.lh11-company-mark{width:28px;height:28px;display:grid;place-items:center;border-radius:8px;color:#234661;background:#dbe9f5;font-weight:800;flex:none}
+.lh11-lane-1 .lh11-company-mark{background:#e1f3eb;color:#08785d}
+.lh11-lane-2 .lh11-company-mark{background:#f0e7f8;color:#634a98}
+.lh11-lane-3 .lh11-company-mark{background:#fff0d9;color:#895100}
+.lh11-market.lh11-ready .lh11-track{animation:lh11-marquee var(--duration,26s) linear infinite;animation-direction:var(--direction,normal);animation-delay:var(--delay,0s)}
+@keyframes lh11-marquee{to{transform:translateX(-50%)}}
+.lh11-market.lh11-paused .lh11-track,.lh11-lane:hover .lh11-track,.lh11-lane:focus-within .lh11-track{animation-play-state:paused!important}
+.lh11-market-more{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;color:white!important;background:#294e66;border:1px solid #7896ac;border-radius:10px;padding:12px;margin-top:18px;font-weight:700;text-decoration:none}
+body.lh11-page{background:var(--lh11-bg);color:var(--lh11-text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;margin:0}
+.lh11-page *{box-sizing:border-box}
+.lh11-page-header{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px clamp(16px,4vw,36px);background:white;border-bottom:1px solid #b8cadb}
+.lh11-page-header a,.lh11-page-footer a{color:#153b5c;text-decoration:none;font-weight:700;font-size:14px}
+.lh11-page-main{max-width:980px;margin:auto;padding:20px 16px 36px}
+.lh11-page-main h1{font-size:clamp(29px,5vw,44px);line-height:1.15;letter-spacing:-.03em;margin:8px 0}
+.lh11-intro{color:#42596e;margin:0 0 18px}
+.lh11-surface{padding:18px;background:white;border:1px solid #b8cadb;border-radius:16px;margin:12px 0}
+.lh11-surface label{display:block;font-size:14px;font-weight:700;margin:10px 0 4px}
+.lh11-surface :is(input:not([type=checkbox]),select,textarea){font:inherit;width:100%;min-height:44px;border:1px solid #8da7bd;border-radius:10px;padding:10px;background:white;color:#152d45}
+.lh11-surface .lh11-check{display:flex;align-items:center;gap:8px;min-height:44px}
+.lh11-check input{width:20px;height:20px}
+.lh11-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lh11-main-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 16px;border:0;border-radius:10px;background:#08785d;color:white;text-decoration:none;font:inherit;font-weight:700;cursor:pointer;margin-top:12px}
+.lh11-directory{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lh11-directory li{display:flex;gap:9px;align-items:center;min-height:48px;padding:8px;border:1px solid #c9d8e3;border-radius:9px;background:#f6fafc;font-size:14px;overflow-wrap:anywhere}
+.lh11-full-market{border-radius:16px;padding:16px!important}
+.lh11-page-footer{padding:16px;text-align:center;background:white;border-top:1px solid #b8cadb}
+.lh11-page [hidden],.lh11-market [hidden]{display:none!important}
+.lh11-page :focus-visible,.lh11-market :focus-visible,.lh11-service:focus-visible,.lh11-delivery-link:focus-visible{outline:3px solid #175dc1;outline-offset:3px}
+@media(max-width:767px){
+#services .lh11-service-grid{grid-template-columns:1fr}
+#services .lh11-service{min-height:70px!important;padding:11px!important}
+#services .v46-home-bridge{padding:16px!important}
+.lh11-directory{grid-template-columns:1fr}
+.lh11-pair{grid-template-columns:1fr}
+body:not(.lh11-page) header .nav-wrap{padding:4px 10px!important;min-height:0!important}
+body:not(.lh11-page) header .nav-wrap>.nav-right{display:flex!important;justify-content:space-between!important;gap:4px!important;align-items:center!important;width:100%!important;max-width:none!important;margin:0!important;min-height:0!important}
+body:not(.lh11-page) header .nav-right>:is(#lkQrOpen,#callbackTrigger,.lk-share-top,#burgerBtn){display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;width:44px!important;min-width:40px!important;max-width:48px!important;height:44px!important;min-height:44px!important;max-height:44px!important;padding:2px!important;background:#fff!important;border:1px solid #c7d8e3!important;border-radius:9px!important;color:#183d5b!important;box-shadow:none!important;margin:0!important}
+body:not(.lh11-page) header .nav-right :is(#lkQrOpen img,.callback-icon,.callback-icon svg,.lk-share-top svg,#burgerBtn svg){width:21px!important;height:21px!important;max-width:21px!important;max-height:21px!important;min-width:0!important;flex:none!important}
+body:not(.lh11-page) header .nav-right :is(.lk-qr-label,.callback-label,.lk-share-top span){font-size:9px!important;line-height:1.1!important;color:#183d5b!important;white-space:nowrap!important;display:block!important;letter-spacing:0!important}
+body:not(.lh11-page) header .nav-right>.lc-application-link{display:flex!important;align-items:center!important;justify-content:center!important;min-width:76px!important;max-width:94px!important;width:auto!important;min-height:44px!important;height:44px!important;padding:4px 9px!important;font-size:12px!important;line-height:1.1!important;border-radius:9px!important;background:#08785d!important;box-shadow:none!important}
+body:not(.lh11-page) header .nav-right>.phone-link{display:none!important}
+}
+body:not(.lh11-page) header .nav-right .msg-max[aria-disabled=true],body:not(.lh11-page) header .nav-right .msg-max:not([href]){display:none!important}
+@media(prefers-reduced-motion:reduce){.lh11-market .lh11-track{animation:none!important}.lh11-lane{overflow-x:auto}.lh11-market .lh11-run[aria-hidden=true]{display:none!important}}
+
+/* Consistent interior surfaces; retain page-specific geometry and financial content. */
+body.lh-interior{background:#e5edf4!important;color:#152d45}
+body.lh-interior .lh-header{background:#fff!important;border-bottom:1px solid #b8cadb!important}
+body.lh-interior :is(.lh-link-card,.lh-hub-section,.catalog-filter){background:#fff!important;border:1px solid #bdcddd!important;border-radius:14px!important;box-shadow:0 3px 12px #163c5809}
+body.lh-interior :is(.lh-link-card,.lh-hub-section) .lh-card-caption{color:#42596e!important}
+body.lh-interior .lh-link-card>.lh-icon:first-child{color:#175dc1;background:#e3edfc;border-radius:9px;padding:5px;width:32px;height:32px}
+body.lh-interior .catalog-filter{background:#cfdfee!important}
+body.lh-interior .v46-filter-bar{background:#cfdfee!important}
+body.lh-interior :is(.v46-field input,.v46-field select){background:white!important}
+body.lh-interior .lh-link-card:focus-visible{outline:3px solid #175dc1;outline-offset:3px}
+
+/* Physical Samsung review: remove inherited white handset stroke and overflowing share label. */
+body:not(.lh11-page) header .nav-right #callbackTrigger .callback-icon{color:#183d5b!important;background:transparent!important;box-shadow:none!important}
+body:not(.lh11-page) header .nav-right #callbackTrigger .callback-icon svg{color:#183d5b!important;stroke:#183d5b!important;display:block!important;visibility:visible!important;opacity:1!important;animation:none!important}
+@media(max-width:767px){
+body:not(.lh11-page) header .nav-right>#callbackTrigger{width:44px!important;min-width:44px!important;max-width:44px!important}
+body:not(.lh11-page) header .nav-right .lk-share-top span{display:none!important}
+body:not(.lh11-page) header .nav-right .lk-share-top svg{width:23px!important;height:23px!important}
+}
+
+/* Explicit grid placement overrides legacy summary span positions. */
+#b2b .partner-v627-card .lh11-partner>.lh11-symbol{grid-column:1!important;grid-row:1!important;position:static!important;inset:auto!important;transform:none!important;margin:0!important;width:44px!important;height:44px!important;display:grid!important;place-items:center!important}
+#b2b .partner-v627-card .lh11-partner>strong{grid-column:2!important;grid-row:1!important;position:static!important;inset:auto!important;transform:none!important;display:block!important;margin:0!important;width:auto!important;max-width:none!important;text-align:left!important}
+#b2b .partner-v627-card .lh11-partner>span:last-child{grid-column:3!important;grid-row:1!important;position:static!important;inset:auto!important;transform:none!important;margin:0!important;width:auto!important;height:auto!important;display:block!important;text-align:right!important}
+#b2b .lh11-partner .lh11-symbol svg{width:24px!important;height:24px!important}

@@ -1,0 +1,22 @@
+/* V659: fullscreen forms and calculator typography only. */
+#calcTab #cPriceNum,#calcTab #cAdvInput{font-weight:600!important}
+#calcTab #cPriceOut,#calcTab #cAdvOut{font-weight:750!important}
+#calcTab .calc-type-heading{gap:4px!important;margin-bottom:5px!important;align-items:stretch!important}
+#calcTab .calc-type-heading label{display:flex!important;align-items:center;font-size:clamp(12px,3.3vw,16px)!important;font-weight:750!important;border:1px solid #c8d6dc;border-radius:8px;padding:5px 6px!important;min-width:0;line-height:1.15}
+#calcTab #calcQuickShare{padding:5px 7px!important;font-weight:800!important;max-width:70%!important;flex:0 1 auto;min-width:0;line-height:1.15!important;animation:v659-attention 2s ease-in-out infinite alternate}
+#calcTab #calcQuickShare span{font-size:clamp(11px,3.2vw,15px)!important;font-weight:800!important}
+#calcTab #calcQuickShare svg{flex-shrink:0;animation:none!important}
+@keyframes v659-attention{0%,25%{background:#e5f7ed;color:#086346;border-color:#16845c}75%,100%{background:#fff1f0;color:#a6262b;border-color:#c94c50}}
+dialog.v659-fullform{position:fixed!important;inset:0!important;margin:0!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:none!important;padding:0!important;border:0!important;border-radius:0!important;box-sizing:border-box!important;background:#f2f7fa;color:#162a3e;overflow:auto;overscroll-behavior:contain}
+dialog.v659-fullform::backdrop{background:#f2f7fa}
+dialog.v659-fullform:not([open]){display:none!important}
+.v659-form-head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #dce5e9;padding:12px 16px;box-sizing:border-box}
+.v659-form-head h2{margin:8px 0 0;font-size:clamp(22px,5vw,30px);line-height:1.25;overflow-wrap:anywhere}
+.v659-back{background:#eff7f4;color:#075b44;font:inherit;font-weight:700;min-height:44px;padding:8px 14px;border:1px solid #bdd9cd;border-radius:9px;cursor:pointer}
+.v659-form-body{box-sizing:border-box;width:min(100%,680px);margin:0 auto;padding:14px 14px max(24px,env(safe-area-inset-bottom))}
+#b2b .v659-fullform .partner-v627-fields,#application .v659-fullform #request{display:grid!important;grid-template-columns:minmax(0,1fr)!important;box-sizing:border-box;width:100%!important;min-width:0!important;padding:14px!important;margin:0!important;background:white;border:1px solid #dce5e9;border-radius:12px}
+.v659-fullform form,.v659-fullform label,.v659-fullform input,.v659-fullform textarea,.v659-fullform button{box-sizing:border-box;min-width:0;max-width:100%}
+.v659-fullform .v655-consent span,.v659-fullform .v656-policy{min-width:0;overflow-wrap:anywhere}
+.v659-fullform .v658-phone input{flex:1;min-width:0;width:0!important}
+html.v659-open{overflow:hidden}
+@media(prefers-reduced-motion:reduce){#calcTab #calcQuickShare{animation:none!important}}

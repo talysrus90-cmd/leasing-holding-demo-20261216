@@ -1,0 +1,248 @@
+/* V46 Visual Language System — applies below approved V45 hero and outside V45 calculator geometry. */
+
+.v46-icon {
+  display: inline-block;
+  inline-size: 20px;
+  block-size: 20px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.85;
+  vertical-align: middle;
+}
+
+/* Unified Category Cards (#servicesGrid) with crisp right-weighted photography & legible left text zone */
+#servicesGrid > a.uniform-v628 {
+  aspect-ratio: 480 / 243 !important;
+  background: linear-gradient(125deg, #ffffff 0%, #f5f8fa 55%, #eef4f6 100%) !important;
+  border: 1px solid #d5e1e6 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 6px 18px rgba(16, 37, 62, 0.06) !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease !important;
+}
+
+#servicesGrid > a.uniform-v628:hover {
+  transform: translateY(-2px);
+  border-color: #087f5b !important;
+  box-shadow: 0 12px 26px rgba(8, 127, 91, 0.13) !important;
+}
+
+#servicesGrid > a.uniform-v628:focus-visible {
+  outline: 3px solid #087f5b !important;
+  outline-offset: 3px !important;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-copy {
+  z-index: 2;
+  padding: 4cqw 1.5cqw 3.4cqw 4cqw !important;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-copy h2 {
+  color: #10253e !important;
+  font-weight: 760 !important;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-copy p {
+  color: #35495e !important;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-copy b {
+  color: #06694a !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-art {
+  mask-image: linear-gradient(104deg, transparent 0%, transparent 32%, rgba(0, 0, 0, 0.62) 46%, #000 62%) !important;
+  -webkit-mask-image: linear-gradient(104deg, transparent 0%, transparent 32%, rgba(0, 0, 0, 0.62) 46%, #000 62%) !important;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-art::after {
+  content: none !important;
+  display: none !important;
+}
+
+#servicesGrid > a.uniform-v628 .uniform-art > img {
+  object-fit: cover !important;
+  object-position: right center !important;
+}
+
+/* Used-asset secondary links & Marketplace / Financing Bridge */
+#servicesGrid .photo-extras {
+  gap: 10px !important;
+  margin-top: 4px;
+}
+
+#servicesGrid .photo-extras a {
+  border: 1px solid #cddbe2 !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  color: #0d3a4b !important;
+  font-weight: 700 !important;
+  transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
+}
+
+#servicesGrid .photo-extras a:hover {
+  background: #f0f9f5 !important;
+  border-color: #087f5b !important;
+  color: #065f44 !important;
+}
+
+.v46-home-bridge {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  padding: 16px 20px;
+  margin-top: 6px;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #10253e 0%, #163d54 62%, #0e5848 100%);
+  color: #ffffff;
+}
+
+.v46-home-bridge-copy {
+  min-width: 240px;
+  flex: 1 1 340px;
+}
+
+.v46-home-bridge-copy strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.v46-home-bridge-copy span {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: #d4e6ef;
+  line-height: 1.4;
+}
+
+.v46-home-bridge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  align-items: center;
+}
+
+.v46-bridge-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.16s ease, transform 0.16s ease;
+}
+
+.v46-bridge-btn--primary {
+  background: #10a376;
+  color: #ffffff;
+  border: 1px solid #28bd8f;
+}
+
+.v46-bridge-btn--primary:hover {
+  background: #0c8963;
+}
+
+.v46-bridge-btn--ghost {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+}
+
+.v46-bridge-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.v46-bridge-btn:focus-visible {
+  outline: 3px solid #8ef0cb;
+  outline-offset: 2px;
+}
+
+/* Interior Quick-Nav Pill Strip & Accessibility Polishing */
+.lh-interior .v46-mkt-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  margin-block: 14px 20px;
+  border-radius: 14px;
+  border: 1px solid #b9ddd0;
+  background: linear-gradient(120deg, #eef9f4, #f5f9fb);
+  color: #122942;
+}
+
+.lh-interior .v46-mkt-banner strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  color: #084b53;
+}
+
+.lh-interior .v46-mkt-banner p {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  color: #395265;
+}
+
+@media (max-width: 767px) {
+  #servicesGrid > a.uniform-v628 {
+    border-radius: 12px !important;
+  }
+  .v46-home-bridge {
+    padding: 14px;
+    border-radius: 12px;
+  }
+  .v46-home-bridge-actions {
+    width: 100%;
+  }
+  .v46-bridge-btn {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-footer .footer-phone {
+    font-size: clamp(20px, 7.2vw, 30.5px);
+  }
+}
+
+.lh-interior .guide-photo img,
+.lh-interior .hero-grid > img[src^="/art/v46-categories/"] {
+  border-radius: 16px;
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 8px 24px rgba(18, 41, 66, 0.08);
+}
+
+.lh-interior .v46-mkt-deep-link {
+  border-color: #08734f;
+  color: #06573e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #servicesGrid > a.uniform-v628,
+  #servicesGrid .photo-extras a,
+  .v46-bridge-btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}

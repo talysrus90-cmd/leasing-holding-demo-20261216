@@ -1,0 +1,28 @@
+
+/* Scoped to customer entry pages. The hidden attribute must win over flex/grid rules. */
+[hidden]:not([hidden="until-found"]){display:none!important}
+.lh-contact-brief{margin:8px 0 18px;color:#40566c}
+.lh-contact-panel .actions{gap:10px;display:flex;flex-wrap:wrap}
+.lh-contact-panel .lh-button{min-height:44px}
+.lh-contact-extra{margin-top:16px}
+.lh-contact-extra summary{cursor:pointer;padding:12px 0;font-weight:650}
+.v46-mkt-main .v46-two-sided-grid{grid-template-columns:minmax(0,1fr)}
+.v46-mkt-main #mkt-rfq-form{max-width:760px}
+.v46-mkt-main .v46-filter-bar{gap:8px}
+.v46-mkt-main .v46-field input,.v46-mkt-main .v46-field select{min-width:0}
+.v46-mkt-main .v46-lot-actions>*{min-height:40px}
+@media(max-width:650px){.lh-contact-panel .actions>*{width:100%;justify-content:center}.v46-mkt-main .v46-lot-actions{gap:5px}}
+
+/* Restore the intended light surface with readable foregrounds. */
+.lh-interior .v46-mkt-main .v46-mkt-hero,.lh-interior .v47-hub-main .v46-mkt-hero,.lh-interior .v46-mkt-hero{background:#ffffff!important;color:#142b45!important;padding:clamp(16px,3vw,24px)!important}
+.lh-interior .v46-mkt-hero h1{color:#142b45!important;font-size:clamp(25px,4.7vw,40px)!important;margin:0!important;line-height:1.16!important}
+.lh-interior .v46-mkt-hero p,.lh-interior .v46-mkt-hero .lh-lead{color:#40566c!important;font-size:15px!important;line-height:1.45!important;margin:8px 0 0!important}
+@media(max-width:650px){
+ .lh-interior .lh-head-inner{padding-block:5px 2px!important;gap:3px 6px!important}
+ .lh-interior .lh-top-nav{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;min-width:0;gap:3px!important;padding-block:2px!important;scrollbar-width:thin}
+ .lh-interior .lh-top-nav a{flex:0 0 auto;min-height:40px!important;padding-inline:8px!important;font-size:.79rem!important}
+ .lh-interior .lh-wayfinding a{min-height:36px!important}
+ .lh-interior .lh-rc10-tools{gap:5px!important;margin:8px 0!important}
+ .lh-interior .lh-rc10-tools a{font-size:.83rem!important;padding:8px 10px!important;min-height:40px!important}
+ .lh-interior .v46-mkt-hero{margin-bottom:10px!important}
+}

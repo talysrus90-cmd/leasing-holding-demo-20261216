@@ -1,0 +1,68 @@
+/* One text style, independent from artwork. */
+#servicesGrid>a.uniform-v628{display:grid!important;grid-template-columns:55% 45%;container-type:inline-size;min-width:0;align-items:stretch;align-self:stretch;line-height:1.2!important;background:#f5f7f9!important;min-height:180px!important;isolation:isolate;text-decoration:none}
+#servicesGrid>a.uniform-v628 .uniform-copy{display:flex;flex-direction:column;gap:8px;min-width:0;padding:14px 5px 13px 13px;color:#142238}
+#servicesGrid>a.uniform-v628 .uniform-copy h2{font-family:Arial,Roboto,sans-serif!important;font-weight:700!important;font-size:clamp(17px,5.25cqw,25px)!important;line-height:1.12!important;letter-spacing:-.02em!important;margin:0!important;padding:0!important;overflow-wrap:break-word}
+#servicesGrid>a.uniform-v628 .uniform-copy p{font:400 clamp(13px,3.8cqw,18px)/1.25 Arial,Roboto,sans-serif!important;color:#374151;margin:0!important}
+#servicesGrid>a.uniform-v628 .uniform-copy b{font:700 clamp(14px,4.2cqw,20px)/1.2 Arial,Roboto,sans-serif!important;color:#08734f;margin-top:auto}
+#servicesGrid>a.uniform-v628 .uniform-art{position:relative;overflow:hidden;min-width:0;min-height:100%;margin-left:-3px}
+#servicesGrid>a.uniform-v628 .uniform-art>img{position:absolute!important;inset:0!important;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center;filter:none!important;mask-image:none!important;-webkit-mask-image:none!important;opacity:1!important;transform:none!important;padding:0!important;margin:0!important}
+#servicesGrid>a.uniform-v628 .uniform-art>img[src$="return.svg"]{object-fit:contain!important;background:#e6f4ee}
+#servicesGrid>a.uniform-v628::before,#servicesGrid>a.uniform-v628::after{content:none!important;display:none!important}
+@media(min-width:768px){#servicesGrid>a.uniform-v628{min-height:210px!important}}
+
+/* V634: restore original category-card proportions without re-encoding artwork. */
+#servicesGrid>a.uniform-v628{height:auto!important;min-height:0!important;align-self:start!important;grid-template-rows:minmax(0,1fr);overflow:hidden!important}
+#servicesGrid>a.uniform-v628 .uniform-copy{padding:3.6cqw 1.2cqw 3.2cqw 3.8cqw;gap:1.35cqw;min-height:0}
+#servicesGrid>a.uniform-v628 .uniform-copy p{font-size:clamp(12px,3.8cqw,18px)!important;line-height:1.15!important}
+#servicesGrid>a.uniform-v628 .uniform-copy h2{line-height:1.08!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-cars.html"]{aspect-ratio:395/208!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-trucks.html"]{aspect-ratio:393/208!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-machines.html"]{aspect-ratio:395/181!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-equipment.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-property.html"]{aspect-ratio:395/197!important}
+#servicesGrid>a.uniform-v628[href="./guide-agriculture.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./guide-vans.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./guide-compute.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./guide-warehouse.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./guide-industrial-buildings.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./guide-medical.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./guide-rail-water.html"]{aspect-ratio:480/243!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-return.html"]{aspect-ratio:393/197!important}
+
+/* V649: original artwork, no new artwork or typography changes. */
+#servicesGrid>a.uniform-v628{position:relative!important}
+#servicesGrid>a.uniform-v628 .uniform-copy{position:relative;z-index:2;grid-column:1}
+#servicesGrid>a.uniform-v628 .uniform-art{position:absolute!important;inset:0!important;margin:0!important;min-height:0!important;z-index:1;pointer-events:none;mask-image:linear-gradient(to right,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628 .uniform-art>img{object-fit:fill!important;object-position:center!important}
+#servicesGrid>a.uniform-v628[href="./v5-service-cars.html"] .uniform-art{mask-image:url("../art/approved-card-masks/photo-cars.png");-webkit-mask-image:url("../art/approved-card-masks/photo-cars.png");mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}
+#servicesGrid>a.uniform-v628[href="./v5-service-trucks.html"] .uniform-art{mask-image:url("../art/approved-card-masks/photo-trucks.png");-webkit-mask-image:url("../art/approved-card-masks/photo-trucks.png");mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}
+#servicesGrid>a.uniform-v628[href="./v5-service-machines.html"] .uniform-art{mask-image:url("../art/approved-card-masks/photo-machines.png");-webkit-mask-image:url("../art/approved-card-masks/photo-machines.png");mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}
+#servicesGrid>a.uniform-v628[href="./v5-service-property.html"] .uniform-art{mask-image:url("../art/approved-card-masks/photo-property.png");-webkit-mask-image:url("../art/approved-card-masks/photo-property.png");mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}
+#servicesGrid>a.uniform-v628[href="./v5-service-return.html"] .uniform-art{mask-image:url("../art/approved-card-masks/photo-return.png");-webkit-mask-image:url("../art/approved-card-masks/photo-return.png");mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}
+
+/* V650: localized middle transition only. Original photographs preserved. */
+#servicesGrid>a.uniform-v628[href="./guide-medical.html"] .uniform-art{mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%);-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%)}
+#servicesGrid>a.uniform-v628[href="./guide-medical.html"] .uniform-art::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("../art/cp67/medical-960.webp");background-size:100% 100%;background-repeat:no-repeat;filter:brightness(0.76) contrast(2.0) saturate(1.08);mask-image:linear-gradient(to right,transparent 25%,black 42%,black 55%,transparent 73%);-webkit-mask-image:linear-gradient(to right,transparent 25%,black 42%,black 55%,transparent 73%)}
+#servicesGrid>a.uniform-v628[href="./guide-rail-water.html"] .uniform-art{mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%);-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%)}
+#servicesGrid>a.uniform-v628[href="./guide-rail-water.html"] .uniform-art::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("../art/cp67/rail-water-960.webp");background-size:100% 100%;background-repeat:no-repeat;filter:brightness(0.81) contrast(1.6) saturate(1.06);mask-image:linear-gradient(to right,transparent 23%,black 41%,black 54%,transparent 69%);-webkit-mask-image:linear-gradient(to right,transparent 23%,black 41%,black 54%,transparent 69%)}
+#servicesGrid>a.uniform-v628[href="./guide-vans.html"] .uniform-art{mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%);-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%)}
+#servicesGrid>a.uniform-v628[href="./guide-vans.html"] .uniform-art::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("../art/cp67/vans-960.webp");background-size:100% 100%;background-repeat:no-repeat;filter:brightness(0.85) contrast(1.4) saturate(1.04);mask-image:linear-gradient(to right,transparent 26%,black 43%,black 51%,transparent 67%);-webkit-mask-image:linear-gradient(to right,transparent 26%,black 43%,black 51%,transparent 67%)}
+#servicesGrid>a.uniform-v628[href="./guide-compute.html"] .uniform-art{mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%);-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%)}
+#servicesGrid>a.uniform-v628[href="./guide-compute.html"] .uniform-art::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("../art/cp67/compute-960.webp");background-size:100% 100%;background-repeat:no-repeat;filter:brightness(0.85) contrast(1.4) saturate(1.04);mask-image:linear-gradient(to right,transparent 26%,black 43%,black 51%,transparent 67%);-webkit-mask-image:linear-gradient(to right,transparent 26%,black 43%,black 51%,transparent 67%)}
+#servicesGrid>a.uniform-v628[href="./guide-warehouse.html"] .uniform-art{mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%);-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 20%,black 36%)}
+#servicesGrid>a.uniform-v628[href="./guide-warehouse.html"] .uniform-art::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("../art/cp67/warehouse-960.webp");background-size:100% 100%;background-repeat:no-repeat;filter:brightness(0.85) contrast(1.4) saturate(1.04);mask-image:linear-gradient(to right,transparent 26%,black 43%,black 51%,transparent 67%);-webkit-mask-image:linear-gradient(to right,transparent 26%,black 43%,black 51%,transparent 67%)}
+#servicesGrid>a.uniform-v628[href="./guide-rail-water.html"] .uniform-art::after{mask-image:linear-gradient(to right,transparent 23%,black 38%,black 54%,transparent 69%);-webkit-mask-image:linear-gradient(to right,transparent 23%,black 38%,black 54%,transparent 69%)}
+
+/* V653: original-size local tonal restoration; fade moves left, no layout change. */
+#servicesGrid>a.uniform-v628[href="./guide-agriculture.html"] .uniform-art{mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628[href="./guide-agriculture.html"] .uniform-art::after{content:none!important}
+#servicesGrid>a.uniform-v628[href="./guide-vans.html"] .uniform-art{mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628[href="./guide-vans.html"] .uniform-art::after{content:none!important}
+#servicesGrid>a.uniform-v628[href="./guide-compute.html"] .uniform-art{mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628[href="./guide-compute.html"] .uniform-art::after{content:none!important}
+#servicesGrid>a.uniform-v628[href="./guide-warehouse.html"] .uniform-art{mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628[href="./guide-warehouse.html"] .uniform-art::after{content:none!important}
+#servicesGrid>a.uniform-v628[href="./guide-medical.html"] .uniform-art{mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628[href="./guide-medical.html"] .uniform-art::after{content:none!important}
+#servicesGrid>a.uniform-v628[href="./guide-rail-water.html"] .uniform-art{mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%);-webkit-mask-image:linear-gradient(100deg,transparent 0%,transparent 23%,black 42%)}
+#servicesGrid>a.uniform-v628[href="./guide-rail-water.html"] .uniform-art::after{content:none!important}

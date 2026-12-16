@@ -1,0 +1,13 @@
+
+.owner-gallery{margin:18px 0;padding:14px;border:1px solid #dfe9e5;border-radius:14px;background:#fff;color:#15202b}
+.owner-gallery h2{margin:0 0 8px;font-size:clamp(20px,5vw,26px);line-height:1.15}
+.owner-gallery p{font-size:13px;line-height:1.4;margin:0 0 12px;color:#526174}
+.owner-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.owner-gallery figure{margin:0;min-width:0;overflow:hidden;border:1px solid #dfe9e5;border-radius:10px;background:#f5f8f6}
+.owner-gallery img{width:100%;height:auto;max-height:300px;aspect-ratio:4/3;object-fit:contain;display:block;background:#f5f8f6}
+.owner-gallery figcaption{font-size:14px;font-weight:700;line-height:1.35;padding:9px 10px}
+@media(max-width:520px){.owner-gallery-grid{grid-template-columns:1fr}}
+
+/* Checkpoint 48: narrow detail pages, no clipping. */
+.wrap.simple h1,.wrap.simple h2{overflow-wrap:anywhere;min-width:0}
+@media(max-width:355px){header .wrap{gap:6px;padding-inline:8px}header .lc-neutral-brand{min-width:0;gap:4px!important}header .lc-neutral-brand .lm-wordmark{overflow-wrap:anywhere}header .lc-detail-actions{min-width:0;flex-wrap:wrap;justify-content:flex-end}.wrap.simple{min-width:0}.wrap.simple .crumbs{overflow-wrap:anywhere}}

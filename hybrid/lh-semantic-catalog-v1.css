@@ -1,0 +1,8 @@
+/* LH semantic catalog status v1: only explicit components. */
+.lh-semantic-note{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;margin:12px 0 20px;border:1px solid var(--lh-line,#cadcde);border-radius:14px;background:var(--lh-paper,#f7fafb);color:var(--lh-copy,#395265);font-size:16px;line-height:1.55;min-width:0}
+.lh-semantic-note .lh-semantic-symbol{display:grid;place-items:center;flex:0 0 24px;width:24px;height:24px;border:1px solid currentColor;border-radius:50%;font-weight:700;color:#506674;line-height:1}
+.lh-semantic-note .lh-semantic-copy{min-width:0;overflow-wrap:anywhere}
+.lh-semantic-note strong{display:block;color:var(--lh-ink,#122942);font-weight:700;margin-bottom:3px}
+.lh-semantic-note .lh-semantic-detail{margin:0}
+@media(max-width:360px){.lh-semantic-note{gap:9px;padding:12px}}
+@media(prefers-reduced-motion:reduce){.lh-semantic-note,.lh-semantic-note *{animation:none!important;transition:none!important}}

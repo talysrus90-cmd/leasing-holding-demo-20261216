@@ -1,0 +1,23 @@
+
+/* Service pages only; approved homepage and calculator are not affected. */
+.lh-commercial .hero{background:#edf5f8!important;color:#142b45!important;padding:clamp(20px,4vw,48px) 0}
+.lh-commercial .hero-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:24px}
+.lh-commercial .hero p{color:#40566c!important;font-size:clamp(16px,2vw,19px);max-width:640px;margin:12px 0}
+.lh-commercial .eyebrow{color:#087354!important;font-size:12px;letter-spacing:.07em}
+.lh-commercial .hero h1{color:#142b45!important;max-width:730px}
+.lh-commercial .service-emblem{display:grid;place-items:center;min-height:180px;border-radius:20px;background:#dcece9;color:#087354}
+.lh-commercial .service-emblem svg{width:88px;height:88px;stroke:currentColor;fill:none;stroke-width:1.5}
+.lh-commercial .section{padding:18px 0}
+.lh-commercial .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lh-commercial .card{padding:18px;min-width:0}
+.lh-commercial .card h2{font-size:19px;margin:8px 0 6px}
+.lh-commercial .card p{margin:0;color:#40566c}
+.lh-commercial .benefit-icon{display:inline-flex;color:#087354}
+.lh-commercial .benefit-icon svg{width:24px;height:24px}
+.lh-commercial .cta-panel{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.lh-commercial .cta-panel h2{margin:0 0 5px}
+.lh-commercial .btn:focus-visible{outline:3px solid #142b45;outline-offset:3px}
+@media(max-width:650px){.lh-commercial .hero-grid{grid-template-columns:1fr;gap:10px}.lh-commercial .hero h1{font-size:29px;line-height:1.15}.lh-commercial .service-emblem{display:none}.lh-commercial .grid{grid-template-columns:1fr;gap:8px}.lh-commercial .section{padding:9px 0}.lh-commercial .card{padding:13px}.lh-commercial .card h2{font-size:18px}.lh-commercial .cta-panel .btn{width:100%}.lh-commercial .hero .actions{margin-top:14px}}
+
+/* Correct icon geometry and keep intentionally hidden controls out of the public interface. */
+.lh-commercial .benefit-icon svg,.lh-commercial .service-emblem svg{fill:none!important;stroke:currentColor!important;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}

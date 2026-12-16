@@ -1,0 +1,11 @@
+/* Only opt-in multi-image galleries. No page-wide gesture handlers. */
+.lh-gallery-controls{display:none}
+@media(max-width:600px){
+  .lh-gallery-enabled .owner-gallery-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:100%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+  .lh-gallery-enabled .owner-gallery-grid>figure{scroll-snap-align:start}
+  .lh-gallery-enabled .lh-gallery-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+  .lh-gallery-controls button{box-sizing:border-box;min-width:44px;min-height:44px;padding:0 12px;border:1px solid #d5e4de;border-radius:10px;background:#fff;color:#086447;font:650 14px/1.3 system-ui,sans-serif}
+  .lh-gallery-controls button:disabled{opacity:.5}
+  .lh-gallery-controls button:focus-visible,.lh-gallery-enabled .owner-gallery-grid:focus-visible{outline:3px solid #087f5b;outline-offset:2px}
+  .lh-gallery-controls span{font-size:14px;color:#526174;white-space:nowrap}
+}

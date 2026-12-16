@@ -1,0 +1,30 @@
+
+[hidden]{display:none!important}
+.lh-selected-asset{background:#edf7f2;border:1px solid #b6daca;padding:12px;border-radius:12px;scroll-margin-top:80px;margin-bottom:12px}
+.lh-selected-asset h3{margin:0 0 4px;color:#142b45}
+.lh-selected-asset p{margin:0 0 8px;color:#086447;font-weight:650}
+.lh-short-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.lh-short-actions .v46-btn{min-height:44px;text-align:center;justify-content:center}
+.v46-lot-actions [data-funding]{min-height:44px}
+.v46-lot-actions [aria-pressed=true]{background:#e5f4ec!important;color:#085944!important;border-color:#08785d!important}
+
+.lh-stock-switch{display:flex;gap:8px;margin:12px 0}
+.lh-stock-switch [aria-pressed=true]{background:#08785d!important;color:white!important;border-color:#08785d!important}
+.lh-stock-photo-button{display:block;width:100%;padding:0;border:0;background:#e7edf1;cursor:pointer}
+.lh-stock-photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block;background:#edf2f5}
+.lh-stock-gallery{margin:0 0 12px}
+.lh-stock-photo-nav{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.lh-stock-card .v46-lot-price{font-size:clamp(17px,2.4vw,25px);font-weight:750;color:#142b45}
+
+.lh-stock-switch{flex-wrap:wrap}
+
+/* Fit stock-card controls on narrow two-column layouts; keep accessible text and 44px targets. */
+@media(max-width:650px){
+ .lh-interior .v46-mkt-main .lh-stock-card .v46-lot-actions>.v46-btn:not([data-funding]){
+  font-size:11px!important; padding:4px 2px!important; white-space:nowrap!important;
+  overflow-wrap:normal!important; word-break:normal!important; min-height:44px!important;
+ }
+}
+@media(max-width:350px){
+ .lh-interior .v46-mkt-main .v46-lot-grid:has(.lh-stock-card){grid-template-columns:minmax(0,1fr)!important}
+}

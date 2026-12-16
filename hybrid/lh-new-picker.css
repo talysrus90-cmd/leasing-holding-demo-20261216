@@ -1,0 +1,13 @@
+.lh-new-flow .lh-condition-categories{display:none!important}
+#lh-new-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+#lh-new-directory[hidden]{display:none!important}
+#lh-new-directory a{display:flex;align-items:center;gap:8px;min-height:62px;padding:8px;border:1px solid #d5e0dc;border-radius:10px;background:#fff;color:#20364c;text-decoration:none;font-size:13px;font-weight:650;line-height:1.2}
+#lh-new-directory a img{width:53px;height:47px;object-fit:cover;border-radius:6px;flex-shrink:0}
+#lh-new-directory a span{flex:1;overflow-wrap:anywhere}
+#lh-new-directory a b{font-size:20px;font-weight:500;color:#617b73}
+.lh-new-choose :is(#lh-quick-models,#lh-model-selected-actions,#mkt-grid,#mkt-empty,#mkt-status,#lh-market-results-title,#lh-model-more,#lh-stock-pages,.v46-toolbar,.lh-market-filters,.lh-market-category-heading,#mkt-tax-strip,#mkt-cat-context,.lh-stock-switch,#lh-market-reference-note,#lh-market-find){display:none!important}
+.lh-new-choose #lh-search-submit{margin:4px 0}
+html[data-lh-theme=dark] #lh-new-directory a{background:#fffcf5!important;color:#233c55!important;border-color:#c5b79e!important}
+html[data-lh-theme=dark] #lh-new-directory a b{color:#967143!important}
+@media(min-width:700px){#lh-new-directory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:350px){#lh-new-directory a img{width:42px;height:43px}#lh-new-directory a{font-size:12px}}

@@ -1,0 +1,7 @@
+/* Compact visible return, aligned to the existing green/white design tokens. */
+.lh-step-nav{box-sizing:border-box;width:min(1120px,100%);margin:0 auto;padding:2px 14px;display:flex;align-items:center}
+.lh-step-nav[hidden]{display:none!important}
+.lh-step-nav a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border:1px solid #d5e4de;border-radius:10px;background:#fff;color:#086447;font:650 15px/1.3 system-ui,sans-serif;text-decoration:none}
+@media(hover:hover){.lh-step-nav a:hover{background:#edf6f1;border-color:#a9cdbd}}
+.lh-step-nav a:active{background:#e2f0e8}
+.lh-step-nav a:focus-visible{outline:3px solid #087f5b;outline-offset:3px}

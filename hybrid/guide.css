@@ -1,0 +1,12 @@
+.crumbs { margin-bottom: .75rem; color: var(--muted); }
+.crumbs a { display: inline-block; padding-block: .35rem; }
+.simple { padding-block: 2rem; max-width: 45rem; }
+.simple h1 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: 1rem; }
+.simple p + a { margin-top: .75rem; }
+.simple .qr { display: block; width: min(14rem, 100%); height: auto; margin-block: .75rem; }
+.simple section { margin-block: 1.5rem; }
+.simple section h2 { font-size: 1.7rem; margin-bottom: .55rem; }
+.simple .guide-intro { font-size: 1.1rem; }
+.guide-photo { margin-block: 1rem; }
+.guide-photo img, .group-photo img { display: block; width: 100%; height: auto; border-radius: .8rem; }
+.guide-photo figcaption { color: var(--muted); font-size: .875rem; padding-block: .35rem; }

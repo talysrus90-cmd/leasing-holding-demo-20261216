@@ -1,0 +1,23 @@
+/* Scoped addition; no changes to hero, header, calculator, existing cards. */
+.lh-mix-entry{margin:0 0 24px;padding:clamp(16px,3vw,28px);border:1px solid #c8dfe0;border-radius:20px;background:#f3faf9;color:#122942;text-align:left}
+.lh-mix-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.lh-mix-heading h2{font-size:clamp(23px,3vw,30px);line-height:1.15;margin:6px 0 8px;letter-spacing:-.025em;color:#122942}
+.lh-mix-heading p{font-size:14px;line-height:1.45;color:#395265;margin:0;max-width:620px}
+.lh-mix-kicker{font-size:12px;letter-spacing:.04em;font-weight:700;color:#09636a}
+.lh-mix-all{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#09636a;border-radius:12px;padding:9px 16px;font-weight:700;color:#fff!important;text-decoration:none!important}
+.lh-mix-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.lh-mix-tile{min-width:0;display:grid;grid-template-columns:1fr auto;align-content:start;gap:8px;padding:14px;border:1px solid #c8dfe0;border-radius:14px;background:#fff;color:#122942!important;text-decoration:none!important;min-height:138px}
+.lh-mix-tile strong{font-size:16px;line-height:1.25;grid-column:1/-1}
+.lh-mix-tile small{grid-column:1/-1;font-size:13px;line-height:1.4;color:#395265}
+.lh-mix-num{font-size:12px;font-weight:750;color:#09636a}.lh-mix-arrow{font-weight:750;color:#09636a;grid-column:2;grid-row:1}
+.lh-mix-entry a:focus-visible,.lh-mix-plan :is(a,button,input,select,textarea):focus-visible{outline:3px solid #09636a;outline-offset:3px}
+.lh-mix-plan{max-width:840px;margin:0 auto;padding:24px 16px 48px}.lh-mix-plan h1{font-size:clamp(27px,4vw,40px)}
+.lh-mix-plan .plan-panel{background:white;border:1px solid #c8dfe0;border-radius:16px;padding:16px;margin-block:16px}
+.lh-mix-plan label{display:block;font-weight:650;font-size:14px;margin:10px 0 4px}.lh-mix-plan :is(input,textarea,select){width:100%;min-height:44px;padding:10px;border:1px solid #809a9f;border-radius:9px;background:#fff;color:#122942;font:inherit}
+.lh-mix-plan .plan-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lh-mix-plan .plan-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lh-mix-plan button{min-height:44px;cursor:pointer;padding:9px 14px;border-radius:10px;border:1px solid #09636a;background:white;color:#09636a;font-weight:650}
+.lh-mix-plan .plan-primary{background:#09636a;color:white}.lh-mix-plan button:disabled{opacity:.5;cursor:default}
+.lh-mix-plan .plan-item{border-top:1px solid #d5e2e8;padding:12px 0}.lh-mix-plan .plan-item strong{display:block;margin-bottom:5px}
+.lh-mix-plan #plan-output{min-height:150px;resize:vertical}.lh-mix-plan [hidden]{display:none!important}
+@media(max-width:767px){.lh-mix-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lh-mix-tile{min-height:132px;padding:11px}.lh-mix-heading{gap:10px}.lh-mix-plan .plan-row{grid-template-columns:1fr}.lh-mix-entry{padding:14px}}
+@media(max-width:350px){.lh-mix-tile strong{font-size:14px}.lh-mix-tile small{font-size:12px}}

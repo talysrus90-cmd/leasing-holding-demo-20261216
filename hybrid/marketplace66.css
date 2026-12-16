@@ -1,0 +1,41 @@
+/* CP66: semantic design tokens; preserve the light CP65 design. */
+:root{
+  --lm-color-ink: #111a2b;
+  --lm-color-muted: #303740;
+  --lm-color-brand: #08734f;
+  --lm-color-action: #087f5b;
+  --lm-color-surface: #ffffff;
+  --lm-color-surface-soft: #f5f7f9;
+  --lm-color-hero: #edf5fc;
+  --lm-color-hero-ink: #14263b;
+  --lm-color-danger: #cc4545;
+  --lm-color-success: #15955a;
+  --lm-typography-family: system-ui,Arial,sans-serif;
+  --lm-typography-card-title-size: 5.8cqw;
+  --lm-typography-card-title-weight: 700;
+  --lm-typography-card-title-leading: 1.04;
+  --lm-typography-card-body-size: 3.95cqw;
+  --lm-typography-card-body-leading: 1.17;
+  --lm-typography-card-link-size: 4.55cqw;
+  --lm-geometry-card-copy-width: 60.5%;
+  --lm-geometry-card-ratio: 395/200;
+  --lm-geometry-radius: 12px;
+  --lm-geometry-focus-offset: 3px;
+  --lm-geometry-touch-min: 44px;
+  --lm-motion-duration: 220ms;
+  --lm-motion-ease: ease;
+}
+#why-broker .lm63-hero{background-color:var(--lm-color-hero);border-radius:var(--lm-geometry-radius)}
+#why-broker .lm63-hero:before{opacity:.59}
+#why-broker .lm63-hero:after{background:linear-gradient(90deg,#f3f8fc 0%,#edf5fc 43%,#edf5fcf2 59%,#edf5fc9c 78%,#edf5fc30 100%)}
+#why-broker .comparison-full:focus-visible,#servicesGrid .photo-service:focus-visible,body>header :is(a,button):focus-visible,#lm63-scroll-apply:focus-visible{outline:3px solid var(--lm-color-brand)!important;outline-offset:var(--lm-geometry-focus-offset)!important}
+#why-broker .comparison-full .lk-comparison-readable{border-radius:var(--lm-geometry-radius)!important}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top img{height:auto!important;align-self:center!important;object-fit:contain!important}
+#why-broker .lk-direct li:before,#why-broker .lk-compass li:before{font-weight:700}
+body>header{transition:transform var(--lm-motion-duration) var(--lm-motion-ease)!important}
+#lm63-scroll-apply{min-height:var(--lm-geometry-touch-min);background:var(--lm-color-action)}
+@media(max-width:767px){
+ body>header .nav-right>:is(button,a):not(.phone-link){min-height:var(--lm-geometry-touch-min)!important}
+ body>header #burgerBtn{min-width:36px!important;min-height:var(--lm-geometry-touch-min)!important}
+}
+@media(prefers-reduced-motion:reduce){body>header,#lm63-scroll-apply{transition:none!important}}

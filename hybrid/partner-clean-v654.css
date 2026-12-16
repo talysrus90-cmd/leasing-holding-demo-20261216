@@ -1,0 +1,19 @@
+/* V654: compact transition and one-step partner proposal. */
+#services{padding-bottom:10px!important}
+#calc-section{padding-top:12px!important}
+#b2b .partner-v627-card summary{min-height:48px;align-items:center}
+#b2b .partner-v627-card summary span{grid-row:1;grid-column:2}
+#b2b .partner-v654-form{gap:10px}
+#b2b .partner-v654-form button[type=submit]{width:100%;min-height:46px}
+#b2b .partner-v654-form .partner-v627-note{margin:0}
+#partner-send-v654{width:min(420px,calc(100% - 32px));max-height:85dvh;overflow:auto;box-sizing:border-box;border:1px solid #d5e4e1;border-radius:16px;padding:18px;color:#162a3e;background:white;box-shadow:0 12px 50px #10253e33}
+#partner-send-v654::backdrop{background:#10253e66}
+.partner-send-head-v654{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.partner-send-head-v654 h3{margin:0;font-size:18px}
+.partner-close-v654{border:0;background:#f0f7f5;border-radius:8px;min-width:44px;min-height:44px;font-size:24px;color:#162a3e;cursor:pointer}
+.partner-send-grid-v654{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.partner-send-grid-v654 button{white-space:normal;min-width:0;min-height:48px;justify-content:center;text-align:center;padding:9px}
+#partner-send-status-v654{margin:10px 0 0;font-size:13px;color:#52666b}
+#partner-fallback-v654 textarea{display:block;width:100%;box-sizing:border-box;margin:8px 0;font:inherit}
+#partner-fallback-v654[hidden]{display:none!important}
+@media(max-width:767px){#services{padding-bottom:6px!important}#calc-section{padding-top:10px!important}}

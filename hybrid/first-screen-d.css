@@ -1,0 +1,32 @@
+/* Owner review candidate D. Scope strictly to the first public section. */
+#why-broker.lh-first-screen{background:#f7f9f8!important;padding:0 0 6px!important}
+#why-broker.lh-first-screen>.container{padding:0 12px!important;max-width:1320px;margin:auto}
+#why-broker .lh-first-heading{margin:0 -12px 12px;padding:20px 16px 18px;background:#112f3a;color:#fff;position:relative;overflow:hidden}
+#why-broker .lh-first-heading:after{content:"";position:absolute;right:-115px;top:-150px;width:310px;height:310px;border:1px solid #416c68;border-radius:50%;box-shadow:0 0 0 26px #112f3a,0 0 0 27px #31544f;pointer-events:none}
+#why-broker .lh-first-heading>*{position:relative;z-index:1}
+#why-broker .lh-first-heading h1{font-size:clamp(25px,6.6vw,42px);line-height:1.13;letter-spacing:-.03em;color:#fff;font-weight:780;margin:0;max-width:960px}
+#why-broker .lh-first-heading h1 span{color:#a7e6cc}
+#why-broker .lh-first-heading p{color:#d9e8e4;font-size:15px;line-height:1.4;margin:8px 0 0}
+#why-broker .lh-first-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+#why-broker .lh-first-card{display:flex;flex-direction:column;min-width:0;padding:14px 15px 8px;border:1px solid #d5e0dc;border-radius:12px;background:#fff;color:#142b45;text-decoration:none;box-shadow:none}
+#why-broker .lh-first-card.lh-first-preferred{background:#e8f4ee;border-color:#8cc4af}
+#why-broker .lh-first-card h2{color:#142b45;font-size:18px;line-height:1.24;margin:0 0 9px;letter-spacing:-.015em}
+#why-broker .lh-first-preferred h2{color:#075b49}
+#why-broker .lh-first-card ul{list-style:none;padding:0;margin:0;display:grid;gap:5px}
+#why-broker .lh-first-card li{position:relative;padding-left:17px;font-size:14px;line-height:1.4;color:#2c4657}
+#why-broker .lh-first-card li:before{content:"×";position:absolute;left:0;top:0;color:#6b7c88;font-weight:700}
+#why-broker .lh-first-preferred li:before{content:"✓";color:#08775e}
+#why-broker .lh-first-more{display:flex;align-items:center;gap:7px;min-height:44px;margin-top:auto;padding-top:4px;color:#0b6554;font-weight:680;font-size:14px}
+#why-broker .lh-first-card:focus-visible{outline:3px solid #08775e;outline-offset:3px}
+#why-broker .lh-route{display:block;width:100%;height:auto;max-height:86px;margin:0 0 10px}
+#why-broker .lh-label{font-size:10px;font-weight:650;fill:#3e5964}
+#why-broker .lh-first-preferred .lh-label{fill:#165f4b}
+#why-broker .lh-line{stroke:#8297a0;stroke-width:1.5;fill:none}
+#why-broker .lh-first-preferred .lh-line{stroke:#218066}
+#why-broker .lh-node{fill:#f4f7f8;stroke:#9bafb8;stroke-width:1}
+#why-broker .lh-first-preferred .lh-node{fill:#fff;stroke:#79b19f}
+#why-broker .lh-primary-node{fill:#16785f;stroke:#16785f}
+#why-broker .lh-primary-label{fill:#fff;font-size:11px;font-weight:650}
+#why-broker .lh-check{stroke:#16785f;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:700px){#why-broker.lh-first-screen>.container{padding:0 24px!important}#why-broker .lh-first-heading{margin:0 -24px 18px;padding:28px 24px;border-radius:0 0 14px 14px}#why-broker .lh-first-heading p{font-size:17px}#why-broker .lh-first-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#why-broker .lh-first-card{padding:19px}#why-broker .lh-first-card h2{font-size:21px}#why-broker .lh-first-card li{font-size:16px}#why-broker .lh-route{max-height:102px}}
+@media(max-width:350px){#why-broker .lh-first-heading{padding-inline:12px}#why-broker .lh-first-card{padding:12px}#why-broker .lh-first-heading h1{font-size:24px}}

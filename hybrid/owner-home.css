@@ -1,0 +1,129 @@
+/* Preserve the actual V5.08 styles; only owner-requested additions. */
+header .nav-wrap>.logo{flex:0 0 auto!important;min-width:0!important}
+header .nav-right .lc-application-link{display:grid;place-items:center;min-height:44px;background:#087f5b;color:#fff;padding:6px 10px;border-radius:9px;font-size:13px;font-weight:800;line-height:1.12;text-align:center;white-space:normal;flex:none}
+header .nav-right .lc-application-link:focus-visible{outline:2px solid #142b45;outline-offset:2px}
+.lc-fold{margin:8px 0;border:1px solid #dce6ec;border-radius:12px;padding:8px 12px;background:#fff}.lc-fold>summary{cursor:pointer;min-height:44px;align-content:center;font-weight:750;color:#142b45}.lc-fold[open]>summary{margin-bottom:8px}.lc-fold #request{margin:0}
+
+#lc-request-panel{scroll-margin-top:100px}
+@media(max-width:767px){header .nav-wrap{gap:4px!important;padding-inline:5px!important}header .nav-right{gap:2px!important;flex:0 1 auto!important}header .logo-mark{width:30px!important;height:30px!important;flex-basis:30px!important;display:grid!important}header .logo-mark svg{width:26px!important;height:26px!important}header .nav-right .lc-application-link{width:69px;min-width:69px;padding:5px 4px;font-size:12px}}
+@media(max-width:360px){header .nav-wrap{padding-inline:3px!important;gap:2px!important}header .nav-right{gap:0!important}header .logo-mark{width:25px!important;height:25px!important;flex-basis:25px!important}header .nav-right .lc-application-link{width:62px;min-width:62px;font-size:11px}header .nav-right .lk-share-top,header .nav-right .burger{width:36px!important;min-width:36px!important;flex-basis:36px!important}header .nav-right .lk-qr-button,header .nav-right .msg-ico{width:40px!important;min-width:40px!important;flex-basis:40px!important}header .nav-right .callback-trigger{width:44px!important;min-width:44px!important;flex-basis:44px!important}}
+
+/* New marketplace brand; retain V5.08 palette and all existing controls. */
+.lm-wordmark{font-size:clamp(15px,1.65vw,24px);font-weight:850;line-height:1.12;letter-spacing:-.02em;color:#142b45;display:block;max-width:180px}
+@media(max-width:560px){header .nav-wrap{display:grid!important;grid-template-columns:1fr!important;gap:3px!important;padding-block:4px!important;justify-items:center}header .nav-wrap>.logo{display:flex!important;align-items:center;justify-content:center;gap:6px!important;min-height:28px!important;margin:0!important}header .nav-wrap .logo-mark{width:26px!important;height:26px!important;flex-basis:26px!important}header .nav-wrap .lm-wordmark{font-size:15px!important;max-width:none;white-space:nowrap}header .nav-right{width:100%!important;justify-content:center!important;gap:2px!important;flex-wrap:nowrap!important}header .nav-right .lk-share-top,header .nav-right .burger,header .nav-right .lk-qr-button,header .nav-right .msg-ico{width:44px!important;min-width:44px!important;flex-basis:44px!important}header .nav-right .lc-application-link{width:62px!important;min-width:62px!important}header .nav-right .callback-trigger{width:44px!important;min-width:44px!important;flex-basis:44px!important}}
+@media(max-width:355px){header .nav-right{gap:0!important}header .nav-wrap{padding-inline:3px!important}}
+
+/* Checkpoint 46: native cards; no new runtime dependencies. */
+header .nav-right .lc-application-link{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ flex-direction:column;position:relative;min-height:44px!important;
+ background:linear-gradient(145deg,#149954,#08723d 70%,#065a35);
+ border:1px solid #08723d;border-radius:16px!important;
+ box-shadow:0 4px 10px #08723d35,inset 0 1px 0 #ffffff35;
+ color:white!important;font-weight:850;line-height:1.08;transition:transform .18s,box-shadow .18s
+}
+header .nav-right .lc-application-link:hover{box-shadow:0 5px 12px #08723d55;transform:translateY(-1px)}
+header .nav-right .lc-application-link:active{transform:translateY(1px)}
+header .nav-right .callback-trigger{align-items:center!important;text-align:center!important;justify-content:center!important}
+header .nav-right .callback-icon{margin-inline:auto!important;display:grid!important;place-items:center}
+header .nav-right .callback-label,header .nav-right .callback-label span{display:block;text-align:center!important;line-height:1.05}
+
+@media(max-width:560px){
+ header .nav-wrap{justify-items:stretch!important}
+ header .nav-wrap>.logo{justify-self:start!important}
+ header .nav-right{width:auto!important;max-width:100%;justify-self:end!important;
+  margin-left:auto!important;justify-content:flex-end!important;gap:2px!important}
+ header .nav-right .callback-trigger{width:53px!important;min-width:53px!important;flex-basis:53px!important}
+ header .nav-right .lc-application-link{width:70px!important;min-width:70px!important;padding:4px!important}
+ header .nav-right .lk-share-top,header .nav-right .burger,header .nav-right .lk-qr-button,header .nav-right .msg-ico{
+  width:44px!important;min-width:44px!important;flex-basis:44px!important}
+}
+@media(max-width:355px){
+ header .nav-right{gap:0!important}
+ header .nav-right .lc-application-link{width:65px!important;min-width:65px!important}
+ header .nav-right .callback-trigger{width:50px!important;min-width:50px!important;flex-basis:50px!important}
+ header .nav-right .lk-share-top,header .nav-right .burger,header .nav-right .lk-qr-button,header .nav-right .msg-ico{
+  width:44px!important;min-width:44px!important;flex-basis:44px!important}
+
+}
+@media(prefers-reduced-motion:reduce){
+ header .nav-right .lc-application-link{transition:none!important;transform:none!important}
+}
+
+/* CP57: original left-image layout, compact list */
+#why-broker .comparison-crops{gap:7px!important}#why-broker .comparison-full .lk-comparison-readable{row-gap:3px!important;padding-top:8px!important;padding-bottom:8px!important}#why-broker .lk-comparison-readable ul{gap:2px!important}#why-broker .lk-comparison-readable li{line-height:1.19!important}#why-broker .lk-compass li b{font-weight:900;color:#056544}#why-broker .lk-compass .lk-comparison-top img{object-fit:contain!important}
+
+/* CP58: original building covers the entire image column; approved artwork remains uncropped. */
+#why-broker .comparison-full .lk-comparison-readable{position:relative;grid-template-columns:minmax(76px,30%) minmax(0,1fr);padding:8px 10px 8px 0!important;grid-template-rows:auto auto auto;align-content:start}
+#why-broker .comparison-full .lk-direct .lk-comparison-top img{position:absolute!important;left:0;top:0;width:30%!important;height:100%!important;max-height:none!important;object-fit:cover!important;object-position:50% 50%!important;border-radius:8px 0 0 8px!important}
+#why-broker .comparison-full .lk-compass{grid-template-columns:minmax(0,42%) minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:8px}
+#why-broker .comparison-full .lk-compass .lk-comparison-top img{grid-row:1/5;grid-column:1;align-self:center!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;border-radius:8px!important}
+
+#why-broker .lk-comparison-top strong{font-weight:850!important}
+#why-broker .lk-compass li b{font-weight:900;color:#056544}
+@media(min-width:768px){#why-broker .comparison-full .lk-compass{grid-template-columns:minmax(0,44%) minmax(0,1fr)}}
+
+/* CP59: anchor absolute image to the card, not the padded grid area. */
+#why-broker .comparison-full .lk-direct .lk-comparison-top img{grid-area:auto!important;inset:0 auto 0 0!important;margin:0!important;padding:0!important;height:100%!important;max-height:none!important;object-fit:cover!important;transform:none!important}
+
+/* CP60: identical image/text columns, full-height artwork without cropping. */
+#why-broker .comparison-full .lk-comparison-readable,
+#why-broker .comparison-full .lk-comparison-readable.lk-compass,
+#why-broker .comparison-full .lk-comparison-readable.lk-direct{
+ display:grid!important;grid-template-columns:38% minmax(0,1fr)!important;
+ column-gap:9px!important;row-gap:3px!important;
+ position:relative!important;padding:9px 10px 9px 0!important;align-content:start!important;
+}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top img{
+ position:absolute!important;grid-area:auto!important;inset:0 auto 0 0!important;
+ width:38%!important;height:100%!important;min-height:0!important;max-height:none!important;
+ margin:0!important;padding:0!important;object-fit:fill!important;object-position:center!important;
+ transform:none!important;border-radius:8px 0 0 8px!important;box-shadow:none!important;
+}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top strong{
+ grid-column:2!important;grid-row:1!important;min-width:0!important;
+}
+#why-broker .comparison-full .lk-comparison-readable ul{grid-column:2!important;grid-row:2!important}
+#why-broker .comparison-full .lk-comparison-readable .lk-read-more{grid-column:2!important;grid-row:3!important}
+
+/* CP61: compact comparison with matching columns; preserve image aspect ratios. */
+#why-broker .comparison-crops{gap:7px!important}
+#why-broker .comparison-full .lk-comparison-readable,
+#why-broker .comparison-full .lk-comparison-readable.lk-direct,
+#why-broker .comparison-full .lk-comparison-readable.lk-compass{
+ grid-template-columns:33% minmax(0,1fr)!important;grid-template-rows:auto auto auto!important;
+ min-height:0!important;height:auto!important;column-gap:8px!important;row-gap:2px!important;
+ padding:6px 8px 6px 0!important;align-content:center!important;
+}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top{display:contents!important}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top img{
+ position:absolute!important;grid-area:auto!important;inset:0 auto 0 0!important;
+ width:33%!important;height:100%!important;min-height:0!important;max-height:none!important;
+ object-fit:contain!important;object-position:center!important;transform:none!important;
+ margin:0!important;padding:0!important;box-shadow:none!important;
+}
+#why-broker .comparison-full .lk-comparison-readable .lk-comparison-top strong{
+ grid-column:2!important;grid-row:1!important;line-height:1.13!important;font-size:clamp(14px,3.8vw,16px)!important;
+}
+#why-broker .comparison-full .lk-comparison-readable ul{gap:2px!important;margin:0!important}
+#why-broker .comparison-full .lk-comparison-readable li{line-height:1.15!important;font-size:clamp(13px,3.55vw,14px)!important}
+#why-broker .comparison-full .lk-comparison-readable .lk-read-more{margin:0!important;line-height:1.15!important}
+@media(min-width:768px){
+ #why-broker .comparison-full .lk-comparison-readable .lk-comparison-top strong{font-size:15px!important}
+ #why-broker .comparison-full .lk-comparison-readable li{font-size:13px!important}
+ #why-broker .comparison-full .lk-comparison-readable .lk-read-more{font-size:13px!important}
+}
+
+#b2b .partner-v627-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+#b2b .partner-v627-card{border:1px solid #d5e4e1;background:#fff;border-radius:12px;min-width:0;overflow:hidden}
+#b2b .partner-v627-card summary{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px;cursor:pointer;list-style:none;color:#17364a;background:#f0f7f5}
+#b2b .partner-v627-card summary::-webkit-details-marker{display:none}
+#b2b .partner-v627-card summary strong{font-size:16px;line-height:1.25}
+#b2b .partner-v627-card summary small{grid-column:1;font-size:13px;color:#52666b}
+#b2b .partner-v627-card summary span{grid-row:1/3;grid-column:2;align-self:center;color:#08734f;font-size:22px}
+#b2b .partner-v627-fields{padding:12px;display:grid;gap:8px}
+#b2b .partner-v627-fields label{display:grid;gap:4px;font-size:14px;font-weight:600}
+#b2b .partner-v627-fields input,#b2b .partner-v627-fields textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;padding:9px;border:1px solid #ccd9df;border-radius:7px;background:white;color:#162a3e}
+
+.partner-v627-note{font-size:12px;color:#52666b;line-height:1.35}
+@media(max-width:767px){#b2b .partner-v627-grid{grid-template-columns:1fr}#services{padding-top:8px!important}#calc-section{scroll-margin-top:0!important}}
