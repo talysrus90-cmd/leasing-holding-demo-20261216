@@ -10,7 +10,7 @@ for(const [form,purpose] of forms){
  const status=document.createElement("p");status.setAttribute("role","status");status.textContent="Тестовый защищённый приём: только синтетические данные.";form.append(status);
  const legal=document.createElement("p");legal.hidden=true;consent.closest("label").before(legal);
  const again=document.createElement("button");again.type="button";again.textContent="Новое обращение";again.hidden=true;form.append(again);
- const url="/asset-request/site-pilot/"+purpose+"/";
+ const url="/asset-request/site-pilot/"+purpose+"/leasing-holding-demo-20261216/";
  let session=null,busy=false,pending=null,uncertain=false;
  function refresh(){button.disabled=busy||!session||session.state!=="ready"||!consent.checked;again.disabled=busy;}
  function show(data,recovered=false){

@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const url = new URL('/', location.href);
+  const url = new URL('/leasing-holding-demo-20261216/', location.href);
   const link = document.getElementById('lh-qr-url');
   const canvas = document.getElementById('lh-preview-qr');
   link.textContent = url.href;

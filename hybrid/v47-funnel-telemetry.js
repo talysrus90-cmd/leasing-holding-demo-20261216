@@ -49,7 +49,7 @@
         path: location.pathname
       };
     } catch {
-      return { source: 'direct', medium: 'web', path: '/' };
+      return { source: 'direct', medium: 'web', path: '/leasing-holding-demo-20261216/' };
     }
   }
 

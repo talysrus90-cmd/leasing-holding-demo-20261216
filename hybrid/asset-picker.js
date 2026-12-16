@@ -17,7 +17,7 @@ let state=null,history=[];
 const cat=()=>Object.keys(labels).find(k=>labels[k]===type.value)||'other';
 const sort=(a,b)=>a.localeCompare(b,'ru');
 function models(brand){
- const names=rows.filter(x=>x[2].startsWith('/leasing-holding-demo-20261216/catalog/cars/'+brand.toLowerCase()+'/')&&x[3]===0).map(x=>({name:x[0],href:x[2]}));
+ const names=rows.filter(x=>x[2].startsWith('/leasing-holding-demo-20261216/catalog/cars/'+brand.toLowerCase()+'/leasing-holding-demo-20261216/')&&x[3]===0).map(x=>({name:x[0],href:x[2]}));
  for(const m of extraModels[brand]||[])if(!names.some(x=>x.name===brand+' '+m))names.push({name:brand+' '+m,href:base[state.cat]});
  return names;
 }

@@ -172,7 +172,7 @@
       return out;
     }
     function stockItem(c){return {id:c.id,kind:'approved_stock',revision:c.revision,model:c.model,category:c.category,group:c.group,condition:c.condition,priceRub:c.price_rub,variant:[c.year?c.year+' г.':'',c.city,c.condition==='new'?'Новое':c.condition==='repossessed'?'Возвратное':'С пробегом'].filter(Boolean).join(' · '),deal:c.deal,photos:c.photos,operatingState:c.specifications?.operating_state,attributes:[...stockSpecs(c),...(c.deal==='cession'?[{label:'Оставшиеся обязательства',value:c.remaining_obligations_rub==null?'Уточняются':store.formatRub(c.remaining_obligations_rub)}]:[]),...(c.mileage===null?[]:[{label:'Пробег',value:c.mileage+' км'}]),...(c.hours===null?[]:[{label:'Наработка',value:c.hours+' м/ч'}]),{label:'НДС',value:({included:'Включён',excluded:'Не включён',not_applicable:'Без НДС',unknown:'Уточняется'})[c.vat]}]}}
-    function photoSrc(sha){return '/api/__pilot/market/photo/'+sha+'/'}
+    function photoSrc(sha){return '/api/__pilot/market/photo/'+sha+'/leasing-holding-demo-20261216/'}
     function gallery(item){
       const image=el('img',{src:photoSrc(item.photos[0]),alt:item.model,className:'lh-stock-photo',width:640,height:420});
       image.addEventListener('error',()=>{image.hidden=true;message.hidden=false});
@@ -622,7 +622,7 @@
       const phone = email ? '' : contactVal;
       const rfqTimeoutMs = resolveRfqTimeoutMs();
       const rawEndpoint = root.dataset.intakeEndpoint || '/asset-request/api/';
-      const rfqEndpoint = rawEndpoint.startsWith('/') && !rawEndpoint.startsWith('//') ? rawEndpoint : '/asset-request/api/';
+      const rfqEndpoint = rawEndpoint.startsWith('/leasing-holding-demo-20261216/') && !rawEndpoint.startsWith('//') ? rawEndpoint : '/asset-request/api/';
 
       rfqSubmit.disabled = true;
       rfqStatus.replaceChildren(el('p', { textContent: 'Проверяем защищённый канал приёма…' }));

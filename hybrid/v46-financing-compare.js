@@ -339,7 +339,7 @@
   function resolveSameOriginEndpoint(raw, fallback) {
     if (typeof raw !== 'string') return fallback;
     const trimmed = raw.trim();
-    if (!trimmed.startsWith('/') || trimmed.startsWith('//') || trimmed.includes('\\') || trimmed.length > 256) {
+    if (!trimmed.startsWith('/leasing-holding-demo-20261216/') || trimmed.startsWith('//') || trimmed.includes('\\') || trimmed.length > 256) {
       return fallback;
     }
     return trimmed;

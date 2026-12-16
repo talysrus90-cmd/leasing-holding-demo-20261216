@@ -1182,7 +1182,7 @@ var qrcode = function() {
   function qrPolynomial(num, shift) {
 
     if (typeof num.length == 'undefined') {
-      throw num.length + '/' + shift;
+      throw num.length + '/leasing-holding-demo-20261216/' + shift;
     }
 
     var _num = function() {
@@ -1709,7 +1709,7 @@ var qrcode = function() {
         case '+' : return 40;
         case '-' : return 41;
         case '.' : return 42;
-        case '/' : return 43;
+        case '/leasing-holding-demo-20261216/' : return 43;
         case ':' : return 44;
         default :
           throw 'illegal char :' + c;
@@ -1797,7 +1797,7 @@ var qrcode = function() {
         } else if (0xE040 <= c && c <= 0xEBBF) {
           c -= 0xC140;
         } else {
-          throw 'illegal char at ' + (i + 1) + '/' + c;
+          throw 'illegal char at ' + (i + 1) + '/leasing-holding-demo-20261216/' + c;
         }
 
         c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
